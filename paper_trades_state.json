@@ -1,5 +1,5 @@
 {
-  "balance": 995.1283844364024,
+  "balance": 995.0952327473033,
   "open": {
     "XAU-SWAP-USDT:2026-11-27T18:15:00+00:00": {
       "symbol": "XAU-SWAP-USDT",
@@ -19,7 +19,7 @@
       "target": 69.77642857142857,
       "quantity": 0.01417434443656981,
       "entry_candle": "2026-11-28T14:45:00+00:00",
-      "last_processed_candle": "2026-11-28T22:00:00+00:00"
+      "last_processed_candle": "2026-11-28T23:00:00+00:00"
     },
     "AAVE-SWAP-USDT:2026-11-28T21:15:00+00:00": {
       "symbol": "AAVE-SWAP-USDT",
@@ -29,16 +29,16 @@
       "target": 91.05142857142857,
       "quantity": 0.10337323177366703,
       "entry_candle": "2026-11-28T21:15:00+00:00",
-      "last_processed_candle": "2026-11-28T22:00:00+00:00"
+      "last_processed_candle": "2026-11-28T23:00:00+00:00"
     },
-    "AVAX-SWAP-USDT:2026-11-28T22:00:00+00:00": {
-      "symbol": "AVAX-SWAP-USDT",
+    "ZEC-SWAP-USDT:2026-11-28T23:00:00+00:00": {
+      "symbol": "ZEC-SWAP-USDT",
       "direction": "SHORT",
-      "entry": 6.432,
-      "stop": 6.457071428571429,
-      "target": 6.381857142857143,
-      "quantity": 1.0105721393034826,
-      "entry_candle": "2026-11-28T22:00:00+00:00",
+      "entry": 716.78,
+      "stop": 722.7585714285714,
+      "target": 704.8228571428571,
+      "quantity": 0.009068333379837607,
+      "entry_candle": "2026-11-28T23:00:00+00:00",
       "last_processed_candle": null
     }
   },
@@ -1530,9 +1530,25 @@
       "gross_pnl": 0.046655384760024655,
       "fees": 0.0060279932308560154,
       "net_pnl": 0.04062739152916864
+    },
+    {
+      "symbol": "AVAX-SWAP-USDT",
+      "direction": "SHORT",
+      "entry": 6.432,
+      "stop": 6.457071428571429,
+      "target": 6.381857142857143,
+      "quantity": 1.0105721393034826,
+      "entry_candle": "2026-11-28T22:00:00+00:00",
+      "last_processed_candle": "2026-11-28T22:30:00+00:00",
+      "trade_id": "AVAX-SWAP-USDT:2026-11-28T22:00:00+00:00",
+      "exit": 6.457071428571429,
+      "exit_reason": "STOP_LOSS",
+      "gross_pnl": -0.025336487206823088,
+      "fees": 0.007815201892324094,
+      "net_pnl": -0.03315168909914718
     }
   ],
   "meta": {
-    "last_crypto_signal": "AVAX-SWAP-USDT:1795904100000"
+    "last_crypto_signal": "ZEC-SWAP-USDT:1795907700000"
   }
 }
