@@ -19,7 +19,17 @@
       "target": 69.77642857142857,
       "quantity": 0.01417434443656981,
       "entry_candle": "2026-11-28T14:45:00+00:00",
-      "last_processed_candle": "2026-11-28T20:30:00+00:00"
+      "last_processed_candle": "2026-11-28T21:00:00+00:00"
+    },
+    "AAVE-SWAP-USDT:2026-11-28T21:15:00+00:00": {
+      "symbol": "AAVE-SWAP-USDT",
+      "direction": "SHORT",
+      "entry": 91.9,
+      "stop": 92.32428571428572,
+      "target": 91.05142857142857,
+      "quantity": 0.10337323177366703,
+      "entry_candle": "2026-11-28T21:15:00+00:00",
+      "last_processed_candle": null
     }
   },
   "closed": [
@@ -1513,6 +1523,6 @@
     }
   ],
   "meta": {
-    "last_crypto_signal": "HYPE-SWAP-USDT:1795898700000"
+    "last_crypto_signal": "AAVE-SWAP-USDT:1795900500000"
   }
 }
