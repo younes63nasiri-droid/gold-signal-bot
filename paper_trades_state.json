@@ -1,5 +1,5 @@
 {
-  "balance": 995.0877570448732,
+  "balance": 995.1283844364024,
   "open": {
     "XAU-SWAP-USDT:2026-11-27T18:15:00+00:00": {
       "symbol": "XAU-SWAP-USDT",
@@ -11,16 +11,6 @@
       "entry_candle": "2026-11-27T18:15:00+00:00",
       "last_processed_candle": "2026-11-28T20:30:00+00:00"
     },
-    "ANT-SWAP-USDT:2026-11-28T09:30:00+00:00": {
-      "symbol": "ANT-SWAP-USDT",
-      "direction": "LONG",
-      "entry": 91.17,
-      "stop": 90.74464285714286,
-      "target": 92.02071428571429,
-      "quantity": 0.054842601733026214,
-      "entry_candle": "2026-11-28T09:30:00+00:00",
-      "last_processed_candle": "2026-11-28T19:30:00+00:00"
-    },
     "SOL-SWAP-USDT:2026-11-28T14:45:00+00:00": {
       "symbol": "SOL-SWAP-USDT",
       "direction": "SHORT",
@@ -29,7 +19,7 @@
       "target": 69.77642857142857,
       "quantity": 0.01417434443656981,
       "entry_candle": "2026-11-28T14:45:00+00:00",
-      "last_processed_candle": "2026-11-28T19:30:00+00:00"
+      "last_processed_candle": "2026-11-28T20:30:00+00:00"
     }
   },
   "closed": [
@@ -1504,9 +1494,25 @@
       "gross_pnl": 0.061966704785362106,
       "fees": 0.007762819977128783,
       "net_pnl": 0.05420388480823332
+    },
+    {
+      "symbol": "ANT-SWAP-USDT",
+      "direction": "LONG",
+      "entry": 91.17,
+      "stop": 90.74464285714286,
+      "target": 92.02071428571429,
+      "quantity": 0.054842601733026214,
+      "entry_candle": "2026-11-28T09:30:00+00:00",
+      "last_processed_candle": "2026-11-28T20:00:00+00:00",
+      "trade_id": "ANT-SWAP-USDT:2026-11-28T09:30:00+00:00",
+      "exit": 92.02071428571429,
+      "exit_reason": "TAKE_PROFIT",
+      "gross_pnl": 0.046655384760024655,
+      "fees": 0.0060279932308560154,
+      "net_pnl": 0.04062739152916864
     }
   ],
   "meta": {
-    "last_crypto_signal": "HYPE-SWAP-USDT:1795895100000"
+    "last_crypto_signal": "HYPE-SWAP-USDT:1795898700000"
   }
 }
