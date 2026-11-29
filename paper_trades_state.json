@@ -1,5 +1,5 @@
 {
-  "balance": 995.0331845390465,
+  "balance": 995.0475083393775,
   "open": {
     "XAU-SWAP-USDT:2026-11-27T18:15:00+00:00": {
       "symbol": "XAU-SWAP-USDT",
@@ -19,7 +19,7 @@
       "target": 69.77642857142857,
       "quantity": 0.01417434443656981,
       "entry_candle": "2026-11-28T14:45:00+00:00",
-      "last_processed_candle": "2026-11-29T01:30:00+00:00"
+      "last_processed_candle": "2026-11-29T02:30:00+00:00"
     },
     "AAVE-SWAP-USDT:2026-11-28T21:15:00+00:00": {
       "symbol": "AAVE-SWAP-USDT",
@@ -29,17 +29,7 @@
       "target": 91.05142857142857,
       "quantity": 0.10337323177366703,
       "entry_candle": "2026-11-28T21:15:00+00:00",
-      "last_processed_candle": "2026-11-29T01:30:00+00:00"
-    },
-    "SOXL-SWAP-USDT:2026-11-29T00:00:00+00:00": {
-      "symbol": "SOXL-SWAP-USDT",
-      "direction": "LONG",
-      "entry": 36.26,
-      "stop": 36.065,
-      "target": 36.65,
-      "quantity": 0.04136789851075565,
-      "entry_candle": "2026-11-29T00:00:00+00:00",
-      "last_processed_candle": "2026-11-29T01:30:00+00:00"
+      "last_processed_candle": "2026-11-29T02:30:00+00:00"
     }
   },
   "closed": [
@@ -1562,9 +1552,25 @@
       "gross_pnl": -0.05421567884945743,
       "fees": 0.007832529407309673,
       "net_pnl": -0.0620482082567671
+    },
+    {
+      "symbol": "SOXL-SWAP-USDT",
+      "direction": "LONG",
+      "entry": 36.26,
+      "stop": 36.065,
+      "target": 36.65,
+      "quantity": 0.04136789851075565,
+      "entry_candle": "2026-11-29T00:00:00+00:00",
+      "last_processed_candle": "2026-11-29T02:30:00+00:00",
+      "trade_id": "SOXL-SWAP-USDT:2026-11-29T00:00:00+00:00",
+      "exit": 36.65,
+      "exit_reason": "TAKE_PROFIT",
+      "gross_pnl": 0.01613348041919473,
+      "fees": 0.0018096800882515167,
+      "net_pnl": 0.014323800330943213
     }
   ],
   "meta": {
-    "last_crypto_signal": "SOXL-SWAP-USDT:1795916700000"
+    "last_crypto_signal": "SOL-SWAP-USDT:1795920300000"
   }
 }
