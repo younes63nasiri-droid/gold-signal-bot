@@ -1,5 +1,5 @@
 {
-  "balance": 995.1171948186844,
+  "balance": 995.1502844065062,
   "open": {
     "XAU-SWAP-USDT:2026-11-27T18:15:00+00:00": {
       "symbol": "XAU-SWAP-USDT",
@@ -11,34 +11,14 @@
       "entry_candle": "2026-11-27T18:15:00+00:00",
       "last_processed_candle": "2026-11-29T08:15:00+00:00"
     },
-    "1000PEPE-SWAP-USDT:2026-11-29T03:30:00+00:00": {
+    "1000PEPE-SWAP-USDT:2026-11-29T08:15:00+00:00": {
       "symbol": "1000PEPE-SWAP-USDT",
       "direction": "SHORT",
-      "entry": 0.0033476,
-      "stop": 0.0033724892857142858,
-      "target": 0.0032978214285714286,
-      "quantity": 597.442944198829,
-      "entry_candle": "2026-11-29T03:30:00+00:00",
-      "last_processed_candle": "2026-11-29T07:15:00+00:00"
-    },
-    "XRP-SWAP-USDT:2026-11-29T05:45:00+00:00": {
-      "symbol": "XRP-SWAP-USDT",
-      "direction": "SHORT",
-      "entry": 0.9353,
-      "stop": 0.9384928571428571,
-      "target": 0.9289142857142858,
-      "quantity": 3.742114829466481,
-      "entry_candle": "2026-11-29T05:45:00+00:00",
-      "last_processed_candle": "2026-11-29T07:15:00+00:00"
-    },
-    "SOXL-SWAP-USDT:2026-11-29T07:15:00+00:00": {
-      "symbol": "SOXL-SWAP-USDT",
-      "direction": "LONG",
-      "entry": 37.06,
-      "stop": 36.75892857142858,
-      "target": 37.66214285714286,
-      "quantity": 0.040474905558553695,
-      "entry_candle": "2026-11-29T07:15:00+00:00",
+      "entry": 0.0033123,
+      "stop": 0.0033428571428571426,
+      "target": 0.003251185714285714,
+      "quantity": 603.8100413609878,
+      "entry_candle": "2026-11-29T08:15:00+00:00",
       "last_processed_candle": null
     }
   },
@@ -1610,9 +1590,57 @@
       "gross_pnl": 0.0877195709622264,
       "fees": 0.011347368257422661,
       "net_pnl": 0.07637220270480374
+    },
+    {
+      "symbol": "1000PEPE-SWAP-USDT",
+      "direction": "SHORT",
+      "entry": 0.0033476,
+      "stop": 0.0033724892857142858,
+      "target": 0.0032978214285714286,
+      "quantity": 597.442944198829,
+      "entry_candle": "2026-11-29T03:30:00+00:00",
+      "last_processed_candle": "2026-11-29T08:15:00+00:00",
+      "trade_id": "1000PEPE-SWAP-USDT:2026-11-29T03:30:00+00:00",
+      "exit": 0.0032978214285714286,
+      "exit_reason": "TAKE_PROFIT",
+      "gross_pnl": 0.029739856272297433,
+      "fees": 0.002382156086236621,
+      "net_pnl": 0.02735770018606081
+    },
+    {
+      "symbol": "XRP-SWAP-USDT",
+      "direction": "SHORT",
+      "entry": 0.9353,
+      "stop": 0.9384928571428571,
+      "target": 0.9289142857142858,
+      "quantity": 3.742114829466481,
+      "entry_candle": "2026-11-29T05:45:00+00:00",
+      "last_processed_candle": "2026-11-29T08:00:00+00:00",
+      "trade_id": "XRP-SWAP-USDT:2026-11-29T05:45:00+00:00",
+      "exit": 0.9289142857142858,
+      "exit_reason": "TAKE_PROFIT",
+      "gross_pnl": 0.023896076125307128,
+      "fees": 0.004185662354324815,
+      "net_pnl": 0.019710413770982312
+    },
+    {
+      "symbol": "SOXL-SWAP-USDT",
+      "direction": "LONG",
+      "entry": 37.06,
+      "stop": 36.75892857142858,
+      "target": 37.66214285714286,
+      "quantity": 0.040474905558553695,
+      "entry_candle": "2026-11-29T07:15:00+00:00",
+      "last_processed_candle": "2026-11-29T08:15:00+00:00",
+      "trade_id": "SOXL-SWAP-USDT:2026-11-29T07:15:00+00:00",
+      "exit": 36.75892857142858,
+      "exit_reason": "STOP_LOSS",
+      "gross_pnl": -0.012185837637807303,
+      "fees": 0.0017926884974173154,
+      "net_pnl": -0.013978526135224618
     }
   ],
   "meta": {
-    "last_crypto_signal": "SOXL-SWAP-USDT:1795937400000"
+    "last_crypto_signal": "1000PEPE-SWAP-USDT:1795941000000"
   }
 }
