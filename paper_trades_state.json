@@ -1,5 +1,5 @@
 {
-  "balance": 995.0475083393775,
+  "balance": 995.1171948186844,
   "open": {
     "XAU-SWAP-USDT:2026-11-27T18:15:00+00:00": {
       "symbol": "XAU-SWAP-USDT",
@@ -11,26 +11,6 @@
       "entry_candle": "2026-11-27T18:15:00+00:00",
       "last_processed_candle": "2026-11-29T05:45:00+00:00"
     },
-    "SOL-SWAP-USDT:2026-11-28T14:45:00+00:00": {
-      "symbol": "SOL-SWAP-USDT",
-      "direction": "SHORT",
-      "entry": 70.55,
-      "stop": 70.93678571428572,
-      "target": 69.77642857142857,
-      "quantity": 0.01417434443656981,
-      "entry_candle": "2026-11-28T14:45:00+00:00",
-      "last_processed_candle": "2026-11-29T04:45:00+00:00"
-    },
-    "AAVE-SWAP-USDT:2026-11-28T21:15:00+00:00": {
-      "symbol": "AAVE-SWAP-USDT",
-      "direction": "SHORT",
-      "entry": 91.9,
-      "stop": 92.32428571428572,
-      "target": 91.05142857142857,
-      "quantity": 0.10337323177366703,
-      "entry_candle": "2026-11-28T21:15:00+00:00",
-      "last_processed_candle": "2026-11-29T04:45:00+00:00"
-    },
     "1000PEPE-SWAP-USDT:2026-11-29T03:30:00+00:00": {
       "symbol": "1000PEPE-SWAP-USDT",
       "direction": "SHORT",
@@ -39,7 +19,17 @@
       "target": 0.0032978214285714286,
       "quantity": 597.442944198829,
       "entry_candle": "2026-11-29T03:30:00+00:00",
-      "last_processed_candle": "2026-11-29T04:45:00+00:00"
+      "last_processed_candle": "2026-11-29T05:45:00+00:00"
+    },
+    "XRP-SWAP-USDT:2026-11-29T05:45:00+00:00": {
+      "symbol": "XRP-SWAP-USDT",
+      "direction": "SHORT",
+      "entry": 0.9353,
+      "stop": 0.9384928571428571,
+      "target": 0.9289142857142858,
+      "quantity": 3.742114829466481,
+      "entry_candle": "2026-11-29T05:45:00+00:00",
+      "last_processed_candle": null
     }
   },
   "closed": [
@@ -1578,9 +1568,41 @@
       "gross_pnl": 0.01613348041919473,
       "fees": 0.0018096800882515167,
       "net_pnl": 0.014323800330943213
+    },
+    {
+      "symbol": "SOL-SWAP-USDT",
+      "direction": "SHORT",
+      "entry": 70.55,
+      "stop": 70.93678571428572,
+      "target": 69.77642857142857,
+      "quantity": 0.01417434443656981,
+      "entry_candle": "2026-11-28T14:45:00+00:00",
+      "last_processed_candle": "2026-11-29T05:45:00+00:00",
+      "trade_id": "SOL-SWAP-USDT:2026-11-28T14:45:00+00:00",
+      "exit": 70.93678571428572,
+      "exit_reason": "STOP_LOSS",
+      "gross_pnl": -0.005482433937430501,
+      "fees": 0.0012032894603624582,
+      "net_pnl": -0.006685723397792959
+    },
+    {
+      "symbol": "AAVE-SWAP-USDT",
+      "direction": "SHORT",
+      "entry": 91.9,
+      "stop": 92.32428571428572,
+      "target": 91.05142857142857,
+      "quantity": 0.10337323177366703,
+      "entry_candle": "2026-11-28T21:15:00+00:00",
+      "last_processed_candle": "2026-11-29T05:30:00+00:00",
+      "trade_id": "AAVE-SWAP-USDT:2026-11-28T21:15:00+00:00",
+      "exit": 91.05142857142857,
+      "exit_reason": "TAKE_PROFIT",
+      "gross_pnl": 0.0877195709622264,
+      "fees": 0.011347368257422661,
+      "net_pnl": 0.07637220270480374
     }
   ],
   "meta": {
-    "last_crypto_signal": "HYPE-SWAP-USDT:1795928400000"
+    "last_crypto_signal": "XRP-SWAP-USDT:1795932000000"
   }
 }
