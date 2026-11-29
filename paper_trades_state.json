@@ -19,7 +19,7 @@
       "target": 0.015877857142857145,
       "quantity": 29.533372711163615,
       "entry_candle": "2026-11-29T10:15:00+00:00",
-      "last_processed_candle": "2026-11-29T14:30:00+00:00"
+      "last_processed_candle": "2026-11-29T15:15:00+00:00"
     }
   },
   "closed": [
@@ -1673,6 +1673,6 @@
     }
   ],
   "meta": {
-    "last_crypto_signal": "PIEVERSE-SWAP-USDT:1795963500000"
+    "last_crypto_signal": "BTW-SWAP-USDT:1795966200000"
   }
 }
