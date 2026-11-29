@@ -1,5 +1,5 @@
 {
-  "balance": 995.129422626388,
+  "balance": 995.0950168833593,
   "open": {
     "XAU-SWAP-USDT:2026-11-27T18:15:00+00:00": {
       "symbol": "XAU-SWAP-USDT",
@@ -19,17 +19,7 @@
       "target": 0.015877857142857145,
       "quantity": 29.533372711163615,
       "entry_candle": "2026-11-29T10:15:00+00:00",
-      "last_processed_candle": "2026-11-29T12:15:00+00:00"
-    },
-    "BNB-SWAP-USDT:2026-11-29T12:15:00+00:00": {
-      "symbol": "BNB-SWAP-USDT",
-      "direction": "SHORT",
-      "entry": 546.47,
-      "stop": 549.2310714285715,
-      "target": 540.9478571428572,
-      "quantity": 0.010064596409683971,
-      "entry_candle": "2026-11-29T12:15:00+00:00",
-      "last_processed_candle": null
+      "last_processed_candle": "2026-11-29T13:30:00+00:00"
     }
   },
   "closed": [
@@ -1664,9 +1654,25 @@
       "gross_pnl": -0.018450709692445038,
       "fees": 0.0024110704258154666,
       "net_pnl": -0.020861780118260505
+    },
+    {
+      "symbol": "BNB-SWAP-USDT",
+      "direction": "SHORT",
+      "entry": 546.47,
+      "stop": 549.2310714285715,
+      "target": 540.9478571428572,
+      "quantity": 0.010064596409683971,
+      "entry_candle": "2026-11-29T12:15:00+00:00",
+      "last_processed_candle": "2026-11-29T13:15:00+00:00",
+      "trade_id": "BNB-SWAP-USDT:2026-11-29T12:15:00+00:00",
+      "exit": 549.2310714285715,
+      "exit_reason": "STOP_LOSS",
+      "gross_pnl": -0.027789069586880974,
+      "fees": 0.006616673441752128,
+      "net_pnl": -0.0344057430286331
     }
   ],
   "meta": {
-    "last_crypto_signal": "BNB-SWAP-USDT:1795955400000"
+    "last_crypto_signal": "BTW-SWAP-USDT:1795959900000"
   }
 }
