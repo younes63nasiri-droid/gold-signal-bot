@@ -1,24 +1,14 @@
 {
-  "balance": 995.2000903802465,
+  "balance": 995.1282596476549,
   "open": {
-    "KORU-SWAP-USDT:2026-11-29T17:00:00+00:00": {
-      "symbol": "KORU-SWAP-USDT",
-      "direction": "LONG",
-      "entry": 6.684,
-      "stop": 6.590464285714286,
-      "target": 6.871071428571429,
-      "quantity": 0.2992220227408737,
-      "entry_candle": "2026-11-29T17:00:00+00:00",
-      "last_processed_candle": "2026-11-29T21:00:00+00:00"
-    },
-    "BNB-SWAP-USDT:2026-11-29T21:00:00+00:00": {
-      "symbol": "BNB-SWAP-USDT",
-      "direction": "LONG",
-      "entry": 554.34,
-      "stop": 551.1728571428572,
-      "target": 560.6742857142858,
-      "quantity": 0.010823682216690117,
-      "entry_candle": "2026-11-29T21:00:00+00:00",
+    "PORTAL-SWAP-USDT:2026-11-29T22:00:00+00:00": {
+      "symbol": "PORTAL-SWAP-USDT",
+      "direction": "SHORT",
+      "entry": 0.0139,
+      "stop": 0.014509642857142856,
+      "target": 0.012680714285714285,
+      "quantity": 35.97122302158274,
+      "entry_candle": "2026-11-29T22:00:00+00:00",
       "last_processed_candle": null
     }
   },
@@ -1750,9 +1740,41 @@
       "gross_pnl": -0.006142699637738263,
       "fees": 0.001196314380217357,
       "net_pnl": -0.00733901401795562
+    },
+    {
+      "symbol": "KORU-SWAP-USDT",
+      "direction": "LONG",
+      "entry": 6.684,
+      "stop": 6.590464285714286,
+      "target": 6.871071428571429,
+      "quantity": 0.2992220227408737,
+      "entry_candle": "2026-11-29T17:00:00+00:00",
+      "last_processed_candle": "2026-11-29T21:30:00+00:00",
+      "trade_id": "KORU-SWAP-USDT:2026-11-29T17:00:00+00:00",
+      "exit": 6.590464285714286,
+      "exit_reason": "STOP_LOSS",
+      "gross_pnl": -0.027987945627083864,
+      "fees": 0.0023832072326237497,
+      "net_pnl": -0.030371152859707613
+    },
+    {
+      "symbol": "BNB-SWAP-USDT",
+      "direction": "LONG",
+      "entry": 554.34,
+      "stop": 551.1728571428572,
+      "target": 560.6742857142858,
+      "quantity": 0.010823682216690117,
+      "entry_candle": "2026-11-29T21:00:00+00:00",
+      "last_processed_candle": "2026-11-29T21:30:00+00:00",
+      "trade_id": "BNB-SWAP-USDT:2026-11-29T21:00:00+00:00",
+      "exit": 551.1728571428572,
+      "exit_reason": "STOP_LOSS",
+      "gross_pnl": -0.03428014782057403,
+      "fees": 0.007179431911307655,
+      "net_pnl": -0.041459579731881684
     }
   ],
   "meta": {
-    "last_crypto_signal": "BNB-SWAP-USDT:1795986900000"
+    "last_crypto_signal": "PORTAL-SWAP-USDT:1795990500000"
   }
 }
