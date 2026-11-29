@@ -19,7 +19,17 @@
       "target": 0.015877857142857145,
       "quantity": 29.533372711163615,
       "entry_candle": "2026-11-29T10:15:00+00:00",
-      "last_processed_candle": "2026-11-29T15:15:00+00:00"
+      "last_processed_candle": "2026-11-29T16:00:00+00:00"
+    },
+    "SOXL-SWAP-USDT:2026-11-29T16:00:00+00:00": {
+      "symbol": "SOXL-SWAP-USDT",
+      "direction": "LONG",
+      "entry": 38.23,
+      "stop": 37.66642857142857,
+      "target": 39.357142857142854,
+      "quantity": 0.03923620193565263,
+      "entry_candle": "2026-11-29T16:00:00+00:00",
+      "last_processed_candle": null
     }
   },
   "closed": [
@@ -1673,6 +1683,6 @@
     }
   ],
   "meta": {
-    "last_crypto_signal": "BTW-SWAP-USDT:1795966200000"
+    "last_crypto_signal": "SOXL-SWAP-USDT:1795968900000"
   }
 }
