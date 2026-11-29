@@ -9,7 +9,17 @@
       "target": 6.871071428571429,
       "quantity": 0.2992220227408737,
       "entry_candle": "2026-11-29T17:00:00+00:00",
-      "last_processed_candle": "2026-11-29T20:00:00+00:00"
+      "last_processed_candle": "2026-11-29T21:00:00+00:00"
+    },
+    "BNB-SWAP-USDT:2026-11-29T21:00:00+00:00": {
+      "symbol": "BNB-SWAP-USDT",
+      "direction": "LONG",
+      "entry": 554.34,
+      "stop": 551.1728571428572,
+      "target": 560.6742857142858,
+      "quantity": 0.010823682216690117,
+      "entry_candle": "2026-11-29T21:00:00+00:00",
+      "last_processed_candle": null
     }
   },
   "closed": [
@@ -1743,6 +1753,6 @@
     }
   ],
   "meta": {
-    "last_crypto_signal": "KORU-SWAP-USDT:1795983300000"
+    "last_crypto_signal": "BNB-SWAP-USDT:1795986900000"
   }
 }
