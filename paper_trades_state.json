@@ -9,7 +9,7 @@
       "target": 0.012680714285714285,
       "quantity": 35.97122302158274,
       "entry_candle": "2026-11-29T22:00:00+00:00",
-      "last_processed_candle": null
+      "last_processed_candle": "2026-11-29T23:00:00+00:00"
     },
     "XAU-SWAP-USDT:2026-11-29T23:00:00+00:00": {
       "symbol": "XAU-SWAP-USDT",
@@ -18,6 +18,16 @@
       "stop": 3670.0839285714283,
       "target": 3694.4321428571425,
       "quantity": 0.0010874884454352674,
+      "entry_candle": "2026-11-29T23:00:00+00:00",
+      "last_processed_candle": null
+    },
+    "O1-SWAP-USDT:2026-11-29T23:00:00+00:00": {
+      "symbol": "O1-SWAP-USDT",
+      "direction": "SHORT",
+      "entry": 0.6717,
+      "stop": 0.6876642857142857,
+      "target": 0.6397714285714284,
+      "quantity": 7.443799315170463,
       "entry_candle": "2026-11-29T23:00:00+00:00",
       "last_processed_candle": null
     }
@@ -1785,6 +1795,6 @@
     }
   ],
   "meta": {
-    "last_crypto_signal": "PORTAL-SWAP-USDT:1795990500000"
+    "last_crypto_signal": "O1-SWAP-USDT:1795994100000"
   }
 }
