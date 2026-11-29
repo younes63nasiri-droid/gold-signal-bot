@@ -19,7 +19,7 @@
       "target": 69.77642857142857,
       "quantity": 0.01417434443656981,
       "entry_candle": "2026-11-28T14:45:00+00:00",
-      "last_processed_candle": "2026-11-28T23:00:00+00:00"
+      "last_processed_candle": "2026-11-29T00:00:00+00:00"
     },
     "AAVE-SWAP-USDT:2026-11-28T21:15:00+00:00": {
       "symbol": "AAVE-SWAP-USDT",
@@ -29,7 +29,7 @@
       "target": 91.05142857142857,
       "quantity": 0.10337323177366703,
       "entry_candle": "2026-11-28T21:15:00+00:00",
-      "last_processed_candle": "2026-11-28T23:00:00+00:00"
+      "last_processed_candle": "2026-11-29T00:00:00+00:00"
     },
     "ZEC-SWAP-USDT:2026-11-28T23:00:00+00:00": {
       "symbol": "ZEC-SWAP-USDT",
@@ -39,6 +39,16 @@
       "target": 704.8228571428571,
       "quantity": 0.009068333379837607,
       "entry_candle": "2026-11-28T23:00:00+00:00",
+      "last_processed_candle": "2026-11-29T00:00:00+00:00"
+    },
+    "SOXL-SWAP-USDT:2026-11-29T00:00:00+00:00": {
+      "symbol": "SOXL-SWAP-USDT",
+      "direction": "LONG",
+      "entry": 36.26,
+      "stop": 36.065,
+      "target": 36.65,
+      "quantity": 0.04136789851075565,
+      "entry_candle": "2026-11-29T00:00:00+00:00",
       "last_processed_candle": null
     }
   },
@@ -1549,6 +1559,6 @@
     }
   ],
   "meta": {
-    "last_crypto_signal": "ZEC-SWAP-USDT:1795907700000"
+    "last_crypto_signal": "SOXL-SWAP-USDT:1795911300000"
   }
 }
