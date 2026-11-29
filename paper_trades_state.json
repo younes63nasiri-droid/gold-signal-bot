@@ -10,6 +10,16 @@
       "quantity": 35.97122302158274,
       "entry_candle": "2026-11-29T22:00:00+00:00",
       "last_processed_candle": null
+    },
+    "XAU-SWAP-USDT:2026-11-29T23:00:00+00:00": {
+      "symbol": "XAU-SWAP-USDT",
+      "direction": "LONG",
+      "entry": 3678.2,
+      "stop": 3670.0839285714283,
+      "target": 3694.4321428571425,
+      "quantity": 0.0010874884454352674,
+      "entry_candle": "2026-11-29T23:00:00+00:00",
+      "last_processed_candle": null
     }
   },
   "closed": [
