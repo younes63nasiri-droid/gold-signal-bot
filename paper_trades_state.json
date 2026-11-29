@@ -19,7 +19,7 @@
       "target": 0.0032978214285714286,
       "quantity": 597.442944198829,
       "entry_candle": "2026-11-29T03:30:00+00:00",
-      "last_processed_candle": "2026-11-29T05:45:00+00:00"
+      "last_processed_candle": "2026-11-29T07:15:00+00:00"
     },
     "XRP-SWAP-USDT:2026-11-29T05:45:00+00:00": {
       "symbol": "XRP-SWAP-USDT",
@@ -29,6 +29,16 @@
       "target": 0.9289142857142858,
       "quantity": 3.742114829466481,
       "entry_candle": "2026-11-29T05:45:00+00:00",
+      "last_processed_candle": "2026-11-29T07:15:00+00:00"
+    },
+    "SOXL-SWAP-USDT:2026-11-29T07:15:00+00:00": {
+      "symbol": "SOXL-SWAP-USDT",
+      "direction": "LONG",
+      "entry": 37.06,
+      "stop": 36.75892857142858,
+      "target": 37.66214285714286,
+      "quantity": 0.040474905558553695,
+      "entry_candle": "2026-11-29T07:15:00+00:00",
       "last_processed_candle": null
     }
   },
@@ -1603,6 +1613,6 @@
     }
   ],
   "meta": {
-    "last_crypto_signal": "XRP-SWAP-USDT:1795932000000"
+    "last_crypto_signal": "SOXL-SWAP-USDT:1795937400000"
   }
 }
