@@ -19,7 +19,7 @@
       "target": 0.015877857142857145,
       "quantity": 29.533372711163615,
       "entry_candle": "2026-11-29T10:15:00+00:00",
-      "last_processed_candle": "2026-11-29T17:00:00+00:00"
+      "last_processed_candle": "2026-11-29T18:00:00+00:00"
     },
     "SOXL-SWAP-USDT:2026-11-29T16:00:00+00:00": {
       "symbol": "SOXL-SWAP-USDT",
@@ -29,7 +29,7 @@
       "target": 39.357142857142854,
       "quantity": 0.03923620193565263,
       "entry_candle": "2026-11-29T16:00:00+00:00",
-      "last_processed_candle": "2026-11-29T17:00:00+00:00"
+      "last_processed_candle": "2026-11-29T18:00:00+00:00"
     },
     "KORU-SWAP-USDT:2026-11-29T17:00:00+00:00": {
       "symbol": "KORU-SWAP-USDT",
@@ -39,6 +39,16 @@
       "target": 6.871071428571429,
       "quantity": 0.2992220227408737,
       "entry_candle": "2026-11-29T17:00:00+00:00",
+      "last_processed_candle": "2026-11-29T18:00:00+00:00"
+    },
+    "SOL-SWAP-USDT:2026-11-29T18:00:00+00:00": {
+      "symbol": "SOL-SWAP-USDT",
+      "direction": "LONG",
+      "entry": 72.04,
+      "stop": 71.66607142857143,
+      "target": 72.78785714285715,
+      "quantity": 0.013881177123820098,
+      "entry_candle": "2026-11-29T18:00:00+00:00",
       "last_processed_candle": null
     }
   },
@@ -1693,6 +1703,6 @@
     }
   ],
   "meta": {
-    "last_crypto_signal": "KORU-SWAP-USDT:1795972500000"
+    "last_crypto_signal": "SOL-SWAP-USDT:1795976100000"
   }
 }
