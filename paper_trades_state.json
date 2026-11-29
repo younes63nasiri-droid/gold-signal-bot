@@ -1,16 +1,6 @@
 {
-  "balance": 995.1650311243941,
+  "balance": 995.2000903802465,
   "open": {
-    "SOXL-SWAP-USDT:2026-11-29T16:00:00+00:00": {
-      "symbol": "SOXL-SWAP-USDT",
-      "direction": "LONG",
-      "entry": 38.23,
-      "stop": 37.66642857142857,
-      "target": 39.357142857142854,
-      "quantity": 0.03923620193565263,
-      "entry_candle": "2026-11-29T16:00:00+00:00",
-      "last_processed_candle": "2026-11-29T19:00:00+00:00"
-    },
     "KORU-SWAP-USDT:2026-11-29T17:00:00+00:00": {
       "symbol": "KORU-SWAP-USDT",
       "direction": "LONG",
@@ -19,17 +9,7 @@
       "target": 6.871071428571429,
       "quantity": 0.2992220227408737,
       "entry_candle": "2026-11-29T17:00:00+00:00",
-      "last_processed_candle": "2026-11-29T19:00:00+00:00"
-    },
-    "SOL-SWAP-USDT:2026-11-29T19:00:00+00:00": {
-      "symbol": "SOL-SWAP-USDT",
-      "direction": "LONG",
-      "entry": 72.56,
-      "stop": 72.11428571428571,
-      "target": 73.45142857142858,
-      "quantity": 0.013781697905181918,
-      "entry_candle": "2026-11-29T19:00:00+00:00",
-      "last_processed_candle": null
+      "last_processed_candle": "2026-11-29T20:00:00+00:00"
     }
   },
   "closed": [
@@ -1728,9 +1708,41 @@
       "gross_pnl": 0.01038113746331403,
       "fees": 0.0012062286824779883,
       "net_pnl": 0.00917490878083604
+    },
+    {
+      "symbol": "SOXL-SWAP-USDT",
+      "direction": "LONG",
+      "entry": 38.23,
+      "stop": 37.66642857142857,
+      "target": 39.357142857142854,
+      "quantity": 0.03923620193565263,
+      "entry_candle": "2026-11-29T16:00:00+00:00",
+      "last_processed_candle": "2026-11-29T19:45:00+00:00",
+      "trade_id": "SOXL-SWAP-USDT:2026-11-29T16:00:00+00:00",
+      "exit": 39.357142857142854,
+      "exit_reason": "TAKE_PROFIT",
+      "gross_pnl": 0.04422480475318561,
+      "fees": 0.0018265348828519113,
+      "net_pnl": 0.042398269870333696
+    },
+    {
+      "symbol": "SOL-SWAP-USDT",
+      "direction": "LONG",
+      "entry": 72.56,
+      "stop": 72.11428571428571,
+      "target": 73.45142857142858,
+      "quantity": 0.013781697905181918,
+      "entry_candle": "2026-11-29T19:00:00+00:00",
+      "last_processed_candle": "2026-11-29T19:45:00+00:00",
+      "trade_id": "SOL-SWAP-USDT:2026-11-29T19:00:00+00:00",
+      "exit": 72.11428571428571,
+      "exit_reason": "STOP_LOSS",
+      "gross_pnl": -0.006142699637738263,
+      "fees": 0.001196314380217357,
+      "net_pnl": -0.00733901401795562
     }
   ],
   "meta": {
-    "last_crypto_signal": "SOL-SWAP-USDT:1795979700000"
+    "last_crypto_signal": "KORU-SWAP-USDT:1795983300000"
   }
 }
