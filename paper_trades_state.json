@@ -1,24 +1,14 @@
 {
-  "balance": 995.141101324096,
+  "balance": 995.3503710472199,
   "open": {
-    "PORTAL-SWAP-USDT:2026-11-29T22:00:00+00:00": {
-      "symbol": "PORTAL-SWAP-USDT",
-      "direction": "SHORT",
-      "entry": 0.0139,
-      "stop": 0.014509642857142856,
-      "target": 0.012680714285714285,
-      "quantity": 35.97122302158274,
-      "entry_candle": "2026-11-29T22:00:00+00:00",
-      "last_processed_candle": "2026-11-29T23:00:00+00:00"
-    },
-    "O1-SWAP-USDT:2026-11-29T23:00:00+00:00": {
-      "symbol": "O1-SWAP-USDT",
-      "direction": "SHORT",
-      "entry": 0.6717,
-      "stop": 0.6876642857142857,
-      "target": 0.6397714285714284,
-      "quantity": 7.443799315170463,
-      "entry_candle": "2026-11-29T23:00:00+00:00",
+    "ANT-SWAP-USDT:2026-11-30T04:00:00+00:00": {
+      "symbol": "ANT-SWAP-USDT",
+      "direction": "LONG",
+      "entry": 94.78,
+      "stop": 93.76214285714286,
+      "target": 96.8157142857143,
+      "quantity": 0.05275374551593163,
+      "entry_candle": "2026-11-30T04:00:00+00:00",
       "last_processed_candle": null
     }
   },
@@ -1798,9 +1788,41 @@
       "gross_pnl": 0.017652267801797253,
       "fees": 0.004810591360681077,
       "net_pnl": 0.012841676441116175
+    },
+    {
+      "symbol": "PORTAL-SWAP-USDT",
+      "direction": "SHORT",
+      "entry": 0.0139,
+      "stop": 0.014509642857142856,
+      "target": 0.012680714285714285,
+      "quantity": 35.97122302158274,
+      "entry_candle": "2026-11-29T22:00:00+00:00",
+      "last_processed_candle": "2026-11-30T01:15:00+00:00",
+      "trade_id": "PORTAL-SWAP-USDT:2026-11-29T22:00:00+00:00",
+      "exit": 0.014509642857142856,
+      "exit_reason": "STOP_LOSS",
+      "gross_pnl": -0.021929599177800622,
+      "fees": 0.0006131577595066804,
+      "net_pnl": -0.022542756937307302
+    },
+    {
+      "symbol": "O1-SWAP-USDT",
+      "direction": "SHORT",
+      "entry": 0.6717,
+      "stop": 0.6876642857142857,
+      "target": 0.6397714285714284,
+      "quantity": 7.443799315170463,
+      "entry_candle": "2026-11-29T23:00:00+00:00",
+      "last_processed_candle": "2026-11-30T00:15:00+00:00",
+      "trade_id": "O1-SWAP-USDT:2026-11-29T23:00:00+00:00",
+      "exit": 0.6397714285714284,
+      "exit_reason": "TAKE_PROFIT",
+      "gross_pnl": 0.23766987813437196,
+      "fees": 0.005857398073119376,
+      "net_pnl": 0.23181248006125257
     }
   ],
   "meta": {
-    "last_crypto_signal": "O1-SWAP-USDT:1795994100000"
+    "last_crypto_signal": "ANT-SWAP-USDT:1796012100000"
   }
 }
