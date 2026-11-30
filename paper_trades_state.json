@@ -1,14 +1,14 @@
 {
-  "balance": 995.3503710472199,
+  "balance": 995.4516981656596,
   "open": {
-    "ANT-SWAP-USDT:2026-11-30T04:00:00+00:00": {
-      "symbol": "ANT-SWAP-USDT",
+    "SKHY-SWAP-USDT:2026-11-30T15:45:00+00:00": {
+      "symbol": "SKHY-SWAP-USDT",
       "direction": "LONG",
-      "entry": 94.78,
-      "stop": 93.76214285714286,
-      "target": 96.8157142857143,
-      "quantity": 0.05275374551593163,
-      "entry_candle": "2026-11-30T04:00:00+00:00",
+      "entry": 128.3,
+      "stop": 126.50750000000001,
+      "target": 131.88500000000002,
+      "quantity": 0.031176929072486356,
+      "entry_candle": "2026-11-30T15:45:00+00:00",
       "last_processed_candle": null
     }
   },
@@ -1820,9 +1820,25 @@
       "gross_pnl": 0.23766987813437196,
       "fees": 0.005857398073119376,
       "net_pnl": 0.23181248006125257
+    },
+    {
+      "symbol": "ANT-SWAP-USDT",
+      "direction": "LONG",
+      "entry": 94.78,
+      "stop": 93.76214285714286,
+      "target": 96.8157142857143,
+      "quantity": 0.05275374551593163,
+      "entry_candle": "2026-11-30T04:00:00+00:00",
+      "last_processed_candle": "2026-11-30T10:15:00+00:00",
+      "trade_id": "ANT-SWAP-USDT:2026-11-30T04:00:00+00:00",
+      "exit": 96.8157142857143,
+      "exit_reason": "TAKE_PROFIT",
+      "gross_pnl": 0.10739155337171828,
+      "fees": 0.00606443493202303,
+      "net_pnl": 0.10132711843969525
     }
   ],
   "meta": {
-    "last_crypto_signal": "ANT-SWAP-USDT:1796012100000"
+    "last_crypto_signal": "SKHY-SWAP-USDT:1796054400000"
   }
 }
