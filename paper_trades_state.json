@@ -1,5 +1,5 @@
 {
-  "balance": 995.1282596476549,
+  "balance": 995.141101324096,
   "open": {
     "PORTAL-SWAP-USDT:2026-11-29T22:00:00+00:00": {
       "symbol": "PORTAL-SWAP-USDT",
@@ -10,16 +10,6 @@
       "quantity": 35.97122302158274,
       "entry_candle": "2026-11-29T22:00:00+00:00",
       "last_processed_candle": "2026-11-29T23:00:00+00:00"
-    },
-    "XAU-SWAP-USDT:2026-11-29T23:00:00+00:00": {
-      "symbol": "XAU-SWAP-USDT",
-      "direction": "LONG",
-      "entry": 3678.2,
-      "stop": 3670.0839285714283,
-      "target": 3694.4321428571425,
-      "quantity": 0.0010874884454352674,
-      "entry_candle": "2026-11-29T23:00:00+00:00",
-      "last_processed_candle": null
     },
     "O1-SWAP-USDT:2026-11-29T23:00:00+00:00": {
       "symbol": "O1-SWAP-USDT",
@@ -1792,6 +1782,22 @@
       "gross_pnl": -0.03428014782057403,
       "fees": 0.007179431911307655,
       "net_pnl": -0.041459579731881684
+    },
+    {
+      "symbol": "XAU-SWAP-USDT",
+      "direction": "LONG",
+      "entry": 3678.2,
+      "stop": 3670.0839285714283,
+      "target": 3694.4321428571425,
+      "quantity": 0.0010874884454352674,
+      "entry_candle": "2026-11-29T23:00:00+00:00",
+      "last_processed_candle": "2026-11-29T23:15:00+00:00",
+      "trade_id": "XAU-SWAP-USDT:2026-11-29T23:00:00+00:00",
+      "exit": 3694.4321428571425,
+      "exit_reason": "TAKE_PROFIT",
+      "gross_pnl": 0.017652267801797253,
+      "fees": 0.004810591360681077,
+      "net_pnl": 0.012841676441116175
     }
   ],
   "meta": {
