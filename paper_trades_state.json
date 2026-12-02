@@ -9,6 +9,16 @@
       "target": 116.76642857142856,
       "quantity": 0.05408328826392645,
       "entry_candle": "2026-12-02T15:45:00+00:00",
+      "last_processed_candle": "2026-12-02T16:00:00+00:00"
+    },
+    "BTC-SWAP-USDT:2026-12-02T16:00:00+00:00": {
+      "symbol": "BTC-SWAP-USDT",
+      "direction": "SHORT",
+      "entry": 59695.2,
+      "stop": 60119.678571428565,
+      "target": 58846.24285714285,
+      "quantity": 0.00010051059381658828,
+      "entry_candle": "2026-12-02T16:00:00+00:00",
       "last_processed_candle": null
     }
   },
@@ -1887,6 +1897,6 @@
     }
   ],
   "meta": {
-    "last_crypto_signal": "ANT-SWAP-USDT:1796227200000"
+    "last_crypto_signal": "BTC-SWAP-USDT:1796228100000"
   }
 }
