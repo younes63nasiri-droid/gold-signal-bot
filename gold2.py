@@ -12,8 +12,8 @@ from risk_manager import calculate_fixed_margin_plan
 from paper_ledger import PaperLedger
 from datetime import datetime, timezone
 
-TOKEN = (os.environ.get("GOLD_TELEGRAM_BOT_TOKEN") or os.environ.get("TELEGRAM_BOT_TOKEN", "")).strip()
-CHAT_ID = "601146458"
+TOKEN = os.environ.get("GOLD_TELEGRAM_BOT_TOKEN", "").strip()
+CHAT_ID = os.environ.get("GOLD_TELEGRAM_CHAT_ID", "").strip()
 TOOBIT_KLINES = "https://api.toobit.com/quote/v1/klines"
 ORDER_MARGIN_USDT = float(os.environ.get("ORDER_MARGIN_USDT") or "0.50")
 
@@ -127,7 +127,9 @@ def atr(bars, period=14):
 
 def send_telegram(message):
     if not TOKEN:
-        raise RuntimeError("Secret با نام TELEGRAM_BOT_TOKEN تنظیم نشده است.")
+        raise RuntimeError("Secret اختصاصی GOLD_TELEGRAM_BOT_TOKEN تنظیم نشده است.")
+    if not CHAT_ID:
+        raise RuntimeError("Secret اختصاصی GOLD_TELEGRAM_CHAT_ID تنظیم نشده است.")
     url = f"https://api.telegram.org/bot{TOKEN}/sendMessage"
     response = requests.post(url, data={"chat_id": CHAT_ID, "text": message}, timeout=20)
     response.raise_for_status()
