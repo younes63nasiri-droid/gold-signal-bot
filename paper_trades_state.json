@@ -1,14 +1,14 @@
 {
-  "balance": 995.5586003948101,
+  "balance": 995.5169209987829,
   "open": {
-    "1000PEPE-SWAP-USDT:2026-12-01T06:30:00+00:00": {
+    "1000PEPE-SWAP-USDT:2026-12-02T04:00:00+00:00": {
       "symbol": "1000PEPE-SWAP-USDT",
-      "direction": "LONG",
-      "entry": 0.0037031,
-      "stop": 0.0036303285714285715,
-      "target": 0.003848642857142857,
-      "quantity": 540.088034349599,
-      "entry_candle": "2026-12-01T06:30:00+00:00",
+      "direction": "SHORT",
+      "entry": 0.0034415,
+      "stop": 0.003470460714285714,
+      "target": 0.0033835785714285715,
+      "quantity": 581.1419439198024,
+      "entry_candle": "2026-12-02T04:00:00+00:00",
       "last_processed_candle": null
     }
   },
@@ -1852,9 +1852,25 @@
       "gross_pnl": 0.11176929072486383,
       "fees": 0.004867061574434918,
       "net_pnl": 0.1069022291504289
+    },
+    {
+      "symbol": "1000PEPE-SWAP-USDT",
+      "direction": "LONG",
+      "entry": 0.0037031,
+      "stop": 0.0036303285714285715,
+      "target": 0.003848642857142857,
+      "quantity": 540.088034349599,
+      "entry_candle": "2026-12-01T06:30:00+00:00",
+      "last_processed_candle": "2026-12-01T13:15:00+00:00",
+      "trade_id": "1000PEPE-SWAP-USDT:2026-12-01T06:30:00+00:00",
+      "exit": 0.0036303285714285715,
+      "exit_reason": "STOP_LOSS",
+      "gross_pnl": -0.039302977813955045,
+      "fees": 0.0023764182133116265,
+      "net_pnl": -0.04167939602726667
     }
   ],
   "meta": {
-    "last_crypto_signal": "1000PEPE-SWAP-USDT:1796107500000"
+    "last_crypto_signal": "1000PEPE-SWAP-USDT:1796184900000"
   }
 }
