@@ -218,6 +218,32 @@ def save_paper_ledger(ledger, sha):
     response.raise_for_status()
     return response.json().get("content", {}).get("sha")
 
+def paper_performance_report(ledger):
+    """Build realized PnL after fees, separated into gold and crypto."""
+    closed = ledger.state.get("closed", [])
+    groups = {
+        "gold": [t for t in closed if str(t.get("symbol", "")).startswith("XAU-")],
+        "crypto": [t for t in closed if not str(t.get("symbol", "")).startswith("XAU-")],
+    }
+
+    def line(label, trades):
+        wins = sum(1 for t in trades if float(t.get("net_pnl", 0)) > 0)
+        losses = len(trades) - wins
+        net = sum(float(t.get("net_pnl", 0)) for t in trades)
+        fees = sum(float(t.get("fees", 0)) for t in trades)
+        win_rate = wins / len(trades) * 100 if trades else 0.0
+        return (f"{label}: بسته {len(trades)} | برد {wins} | باخت {losses} "
+                f"| درصد برد {win_rate:.1f}% | خالص {net:+.3f} USDT | کارمزد {fees:.3f}")
+
+    return (
+        "📊 عملکرد دفتر آزمایشی (سود خالص پس از کارمزد)\\n"
+        + line("کل", closed) + "\\n"
+        + line("🥇 طلا", groups["gold"]) + "\\n"
+        + line("🪙 ارزها", groups["crypto"]) + "\\n"
+        + f"📌 معاملات باز: {len(ledger.state.get('open', {}))} | سود شناور محاسبه نشده است."
+    )
+
+
 def expire_previous_gold_signal(candles):
     state, sha = load_gold_state()
     if not state:
@@ -343,7 +369,8 @@ def analyze():
             f"📊 ATR: {current_atr:.3f}\n"
             f"⏱ زمان کندل: {candle_id}\n\n"
             "ربات فعال است و در بررسی بعدی دوباره بازار را تحلیل می‌کند.\n"
-            "⚠️ این گزارش توصیه مالی نیست."
+            + paper_performance_report(ledger) + "\\n"
+            + "⚠️ این گزارش توصیه مالی نیست."
         )
         send_telegram(status_message)
         print("No-trade status message sent.")
@@ -376,7 +403,8 @@ def analyze():
         + (f"🧪 مارجین ثابت آزمایشی: {paper_plan.margin_usdt:.2f} USDT | حجم اسمی: {paper_plan.notional_usdt:.2f} USDT | ریسک: {paper_plan.max_loss_usdt:.4f} USDT\n" if paper_plan.allowed else "🧪 ورود آزمایشی رد شد: " + paper_plan.reason + "\n")
         + "⏳ اعتبار ورود: ۱۵ دقیقه؛ اگر قیمت ورود نرسید، سیگنال لغو می‌شود.\n\n"
         f"⏱ زمان سیگنال: {candle_id}\n"
-        "⚠️ سیگنال آزمایشی است؛ قبل از معامله بررسی شود."
+        + paper_performance_report(ledger) + "\\n"
+        + "⚠️ سیگنال آزمایشی است؛ قبل از معامله بررسی شود."
     )
     send_telegram(message)
     save_pending_gold_signal(price, direction, candle_id)
@@ -412,7 +440,7 @@ def analyze_best_crypto_market():
             + "\n🟡 فعلاً هیچ موقعیت قدرتمندی پیدا نشد.\n"
             + "برای جلوگیری از سیگنال ضعیف، ورود پیشنهاد نمی‌شود.\n"
             + "ربات در نوبت بعدی دوباره بازار را اسکن می‌کند.\n"
-            + f"\n🧪 دفتر آزمایشی: موجودی {summary['balance']:.2f} | باز {summary['open_count']} | بسته {summary['closed_count']} | سود/زیان خالص {summary['net_pnl']:.2f}"
+            + "\\n" + paper_performance_report(ledger)
         )
         print("No qualifying crypto opportunity.")
         return
@@ -471,7 +499,7 @@ def analyze_best_crypto_market():
         + f"📈 RSI: {best['rsi']} | ATR: {best['atr_pct']}%\n"
         + f"💧 حجم معاملات ۲۴ساعته: {best['quote_volume_24h']:.0f} USDT\n"
         + sizing_message
-        + f"\n🧪 دفتر آزمایشی: موجودی {paper_summary['balance']:.2f} | باز {paper_summary['open_count']} | بسته {paper_summary['closed_count']} | سود/زیان خالص {paper_summary['net_pnl']:.2f}"
+        + "\\n" + paper_performance_report(ledger)
         + "\n⚠️ فقط شبیه‌سازی است؛ هیچ سفارش واقعی ثبت نمی‌شود."
     )
     send_telegram(message)
