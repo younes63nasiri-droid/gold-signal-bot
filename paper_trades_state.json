@@ -1,24 +1,14 @@
 {
-  "balance": 995.4976806148142,
+  "balance": 995.2831287485175,
   "open": {
-    "ANT-SWAP-USDT:2026-12-02T15:45:00+00:00": {
-      "symbol": "ANT-SWAP-USDT",
+    "MEME-SWAP-USDT:2026-12-03T03:45:00+00:00": {
+      "symbol": "MEME-SWAP-USDT",
       "direction": "LONG",
-      "entry": 110.94,
-      "stop": 108.02678571428571,
-      "target": 116.76642857142856,
-      "quantity": 0.05408328826392645,
-      "entry_candle": "2026-12-02T15:45:00+00:00",
-      "last_processed_candle": "2026-12-02T16:00:00+00:00"
-    },
-    "BTC-SWAP-USDT:2026-12-02T16:00:00+00:00": {
-      "symbol": "BTC-SWAP-USDT",
-      "direction": "SHORT",
-      "entry": 59695.2,
-      "stop": 60119.678571428565,
-      "target": 58846.24285714285,
-      "quantity": 0.00010051059381658828,
-      "entry_candle": "2026-12-02T16:00:00+00:00",
+      "entry": 0.0006056,
+      "stop": 0.0005645535714285714,
+      "target": 0.0006876928571428571,
+      "quantity": 3302.5099075297226,
+      "entry_candle": "2026-12-03T03:45:00+00:00",
       "last_processed_candle": null
     }
   },
@@ -1894,9 +1884,41 @@
       "gross_pnl": -0.01683028579730588,
       "fees": 0.0024100981714783834,
       "net_pnl": -0.019240383968784264
+    },
+    {
+      "symbol": "ANT-SWAP-USDT",
+      "direction": "LONG",
+      "entry": 110.94,
+      "stop": 108.02678571428571,
+      "target": 116.76642857142856,
+      "quantity": 0.05408328826392645,
+      "entry_candle": "2026-12-02T15:45:00+00:00",
+      "last_processed_candle": "2026-12-02T16:15:00+00:00",
+      "trade_id": "ANT-SWAP-USDT:2026-12-02T15:45:00+00:00",
+      "exit": 108.02678571428571,
+      "exit_reason": "STOP_LOSS",
+      "gross_pnl": -0.1575562079888745,
+      "fees": 0.007105466275206674,
+      "net_pnl": -0.16466167426408118
+    },
+    {
+      "symbol": "BTC-SWAP-USDT",
+      "direction": "SHORT",
+      "entry": 59695.2,
+      "stop": 60119.678571428565,
+      "target": 58846.24285714285,
+      "quantity": 0.00010051059381658828,
+      "entry_candle": "2026-12-02T16:00:00+00:00",
+      "last_processed_candle": "2026-12-02T16:45:00+00:00",
+      "trade_id": "BTC-SWAP-USDT:2026-12-02T16:00:00+00:00",
+      "exit": 60119.678571428565,
+      "exit_reason": "STOP_LOSS",
+      "gross_pnl": -0.04266459327670246,
+      "fees": 0.007225598755966021,
+      "net_pnl": -0.04989019203266848
     }
   ],
   "meta": {
-    "last_crypto_signal": "BTC-SWAP-USDT:1796228100000"
+    "last_crypto_signal": "MEME-SWAP-USDT:1796270400000"
   }
 }
