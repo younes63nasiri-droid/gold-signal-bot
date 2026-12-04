@@ -1,14 +1,14 @@
 {
-  "balance": 995.1452538452338,
+  "balance": 995.0906964222502,
   "open": {
-    "CKB-SWAP-USDT:2026-12-04T05:00:00+00:00": {
-      "symbol": "CKB-SWAP-USDT",
-      "direction": "LONG",
-      "entry": 0.0009715,
-      "stop": 0.000919632142857143,
-      "target": 0.0010752357142857142,
-      "quantity": 1029.336078229542,
-      "entry_candle": "2026-12-04T05:00:00+00:00",
+    "TQQQX-SWAP-USDT:2026-12-04T13:45:00+00:00": {
+      "symbol": "TQQQX-SWAP-USDT",
+      "direction": "SHORT",
+      "entry": 50.28,
+      "stop": 50.91321428571429,
+      "target": 49.013571428571424,
+      "quantity": 0.11933174224343675,
+      "entry_candle": "2026-12-04T13:45:00+00:00",
       "last_processed_candle": null
     }
   },
@@ -1932,9 +1932,25 @@
       "gross_pnl": -0.13555623702585387,
       "fees": 0.0023186662577844874,
       "net_pnl": -0.13787490328363836
+    },
+    {
+      "symbol": "CKB-SWAP-USDT",
+      "direction": "LONG",
+      "entry": 0.0009715,
+      "stop": 0.000919632142857143,
+      "target": 0.0010752357142857142,
+      "quantity": 1029.336078229542,
+      "entry_candle": "2026-12-04T05:00:00+00:00",
+      "last_processed_candle": "2026-12-04T05:45:00+00:00",
+      "trade_id": "CKB-SWAP-USDT:2026-12-04T05:00:00+00:00",
+      "exit": 0.000919632142857143,
+      "exit_reason": "STOP_LOSS",
+      "gross_pnl": -0.053389456657598616,
+      "fees": 0.0011679663260054408,
+      "net_pnl": -0.054557422983604054
     }
   ],
   "meta": {
-    "last_crypto_signal": "CKB-SWAP-USDT:1796361300000"
+    "last_crypto_signal": "TQQQX-SWAP-USDT:1796392800000"
   }
 }
