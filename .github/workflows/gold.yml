@@ -47,5 +47,5 @@ jobs:
           TOOBIT_API_KEY: ${{ secrets.TOOBIT_API_KEY }}
           TOOBIT_API_SECRET: ${{ secrets.TOOBIT_API_SECRET }}
           GITHUB_TOKEN: ${{ github.token }}
-          ORDER_MARGIN_USDT: "0.50"
+          ORDER_MARGIN_USDT: "0.30"
         run: python gold2.py
