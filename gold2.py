@@ -15,7 +15,7 @@ from datetime import datetime, timezone
 TOKEN = os.environ.get("GOLD_TELEGRAM_BOT_TOKEN", "").strip()
 CHAT_ID = os.environ.get("GOLD_TELEGRAM_CHAT_ID", "").strip()
 TOOBIT_KLINES = "https://api.toobit.com/quote/v1/klines"
-ORDER_MARGIN_USDT = float(os.environ.get("ORDER_MARGIN_USDT") or "0.50")
+ORDER_MARGIN_USDT = float(os.environ.get("ORDER_MARGIN_USDT") or "0.30")
 
 
 def get_candles(interval, symbol):
