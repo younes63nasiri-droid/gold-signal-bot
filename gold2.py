@@ -386,7 +386,7 @@ def analyze():
         ledger.summary()["balance"], price, stop_loss,
         "LONG" if direction == "BUY" else "SHORT",
         margin_usdt=ORDER_MARGIN_USDT, risk_pct=0.5,
-        max_leverage=gold_leverage_cap, min_notional_usdt=gold_min_notional,
+        max_leverage=min(gold_leverage_cap, 3), min_notional_usdt=gold_min_notional,
     )
     leverage = paper_plan.leverage if paper_plan.allowed else 0
     if paper_plan.allowed and not any(t.get("symbol") == gold_symbol for t in ledger.state["open"].values()):
@@ -461,7 +461,7 @@ def analyze_best_crypto_market():
     sizing = calculate_fixed_margin_plan(
         ledger.summary()["balance"], entry, stop, direction,
         margin_usdt=ORDER_MARGIN_USDT, risk_pct=0.5,
-        max_leverage=int(best["leverage_cap"]), min_notional_usdt=float(best["min_notional_usdt"]),
+        max_leverage=min(int(best["leverage_cap"]), 3), min_notional_usdt=float(best["min_notional_usdt"]),
     )
     leverage = sizing.leverage if sizing.allowed else 1
     sizing_message = (
@@ -497,7 +497,7 @@ def analyze_best_crypto_market():
         + f"💰 ورود: {format_price(entry)} USDT\n"
         + f"🎯 حد سود: {format_price(target)} USDT\n"
         + f"🛑 حد ضرر: {format_price(stop)} USDT\n"
-        + f"⚖️ اهرم پیشنهادی متغیر: {leverage}x (سقف 10x در شبیه‌سازی)\n"
+        + f"⚖️ اهرم پیشنهادی متغیر: {leverage}x (سقف 3x)\n"
         + f"📈 RSI: {best['rsi']} | ATR: {best['atr_pct']}%\n"
         + f"💧 حجم معاملات ۲۴ساعته: {best['quote_volume_24h']:.0f} USDT\n"
         + sizing_message
