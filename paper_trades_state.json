@@ -1,14 +1,14 @@
 {
-  "balance": 995.2831287485175,
+  "balance": 995.1452538452338,
   "open": {
-    "MEME-SWAP-USDT:2026-12-03T03:45:00+00:00": {
-      "symbol": "MEME-SWAP-USDT",
+    "CKB-SWAP-USDT:2026-12-04T05:00:00+00:00": {
+      "symbol": "CKB-SWAP-USDT",
       "direction": "LONG",
-      "entry": 0.0006056,
-      "stop": 0.0005645535714285714,
-      "target": 0.0006876928571428571,
-      "quantity": 3302.5099075297226,
-      "entry_candle": "2026-12-03T03:45:00+00:00",
+      "entry": 0.0009715,
+      "stop": 0.000919632142857143,
+      "target": 0.0010752357142857142,
+      "quantity": 1029.336078229542,
+      "entry_candle": "2026-12-04T05:00:00+00:00",
       "last_processed_candle": null
     }
   },
@@ -1916,9 +1916,25 @@
       "gross_pnl": -0.04266459327670246,
       "fees": 0.007225598755966021,
       "net_pnl": -0.04989019203266848
+    },
+    {
+      "symbol": "MEME-SWAP-USDT",
+      "direction": "LONG",
+      "entry": 0.0006056,
+      "stop": 0.0005645535714285714,
+      "target": 0.0006876928571428571,
+      "quantity": 3302.5099075297226,
+      "entry_candle": "2026-12-03T03:45:00+00:00",
+      "last_processed_candle": "2026-12-03T05:00:00+00:00",
+      "trade_id": "MEME-SWAP-USDT:2026-12-03T03:45:00+00:00",
+      "exit": 0.0005645535714285714,
+      "exit_reason": "STOP_LOSS",
+      "gross_pnl": -0.13555623702585387,
+      "fees": 0.0023186662577844874,
+      "net_pnl": -0.13787490328363836
     }
   ],
   "meta": {
-    "last_crypto_signal": "MEME-SWAP-USDT:1796270400000"
+    "last_crypto_signal": "CKB-SWAP-USDT:1796361300000"
   }
 }
