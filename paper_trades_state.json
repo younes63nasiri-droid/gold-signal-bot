@@ -1,14 +1,14 @@
 {
-  "balance": 995.0906964222502,
+  "balance": 995.0078885207841,
   "open": {
-    "TQQQX-SWAP-USDT:2026-12-04T13:45:00+00:00": {
-      "symbol": "TQQQX-SWAP-USDT",
-      "direction": "SHORT",
-      "entry": 50.28,
-      "stop": 50.91321428571429,
-      "target": 49.013571428571424,
-      "quantity": 0.11933174224343675,
-      "entry_candle": "2026-12-04T13:45:00+00:00",
+    "ANT-SWAP-USDT:2026-12-04T17:00:00+00:00": {
+      "symbol": "ANT-SWAP-USDT",
+      "direction": "LONG",
+      "entry": 122.3,
+      "stop": 117.45607142857143,
+      "target": 131.98785714285714,
+      "quantity": 0.053147996729354045,
+      "entry_candle": "2026-12-04T17:00:00+00:00",
       "last_processed_candle": null
     }
   },
@@ -1948,9 +1948,25 @@
       "gross_pnl": -0.053389456657598616,
       "fees": 0.0011679663260054408,
       "net_pnl": -0.054557422983604054
+    },
+    {
+      "symbol": "TQQQX-SWAP-USDT",
+      "direction": "SHORT",
+      "entry": 50.28,
+      "stop": 50.91321428571429,
+      "target": 49.013571428571424,
+      "quantity": 0.11933174224343675,
+      "entry_candle": "2026-12-04T13:45:00+00:00",
+      "last_processed_candle": "2026-12-04T14:00:00+00:00",
+      "trade_id": "TQQQX-SWAP-USDT:2026-12-04T13:45:00+00:00",
+      "exit": 50.91321428571429,
+      "exit_reason": "STOP_LOSS",
+      "gross_pnl": -0.07556256392771937,
+      "fees": 0.00724533753835663,
+      "net_pnl": -0.082807901466076
     }
   ],
   "meta": {
-    "last_crypto_signal": "TQQQX-SWAP-USDT:1796392800000"
+    "last_crypto_signal": "ANT-SWAP-USDT:1796404500000"
   }
 }
