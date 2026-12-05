@@ -1,5 +1,5 @@
 {
-  "balance": 995.0078885207841,
+  "balance": 995.0707312516885,
   "open": {
     "ANT-SWAP-USDT:2026-12-04T17:00:00+00:00": {
       "symbol": "ANT-SWAP-USDT",
@@ -9,17 +9,7 @@
       "target": 131.98785714285714,
       "quantity": 0.053147996729354045,
       "entry_candle": "2026-12-04T17:00:00+00:00",
-      "last_processed_candle": "2026-12-04T21:45:00+00:00"
-    },
-    "ETH-SWAP-USDT:2026-12-04T20:30:00+00:00": {
-      "symbol": "ETH-SWAP-USDT",
-      "direction": "SHORT",
-      "entry": 1527.72,
-      "stop": 1552.6232142857143,
-      "target": 1477.9135714285715,
-      "quantity": 0.0013091404184012777,
-      "entry_candle": "2026-12-04T20:30:00+00:00",
-      "last_processed_candle": "2026-12-04T21:45:00+00:00"
+      "last_processed_candle": "2026-12-05T03:15:00+00:00"
     }
   },
   "closed": [
@@ -1974,9 +1964,25 @@
       "gross_pnl": -0.07556256392771937,
       "fees": 0.00724533753835663,
       "net_pnl": -0.082807901466076
+    },
+    {
+      "symbol": "ETH-SWAP-USDT",
+      "direction": "SHORT",
+      "entry": 1527.72,
+      "stop": 1552.6232142857143,
+      "target": 1477.9135714285715,
+      "quantity": 0.0013091404184012777,
+      "entry_candle": "2026-12-04T20:30:00+00:00",
+      "last_processed_candle": "2026-12-04T22:30:00+00:00",
+      "trade_id": "ETH-SWAP-USDT:2026-12-04T20:30:00+00:00",
+      "exit": 1477.9135714285715,
+      "exit_reason": "TAKE_PROFIT",
+      "gross_pnl": 0.06520360873907335,
+      "fees": 0.002360877834756556,
+      "net_pnl": 0.0628427309043168
     }
   ],
   "meta": {
-    "last_crypto_signal": "NVDA-SWAP-USDT:1796421600000"
+    "last_crypto_signal": "BTW-SWAP-USDT:1796441400000"
   }
 }
