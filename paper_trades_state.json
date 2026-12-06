@@ -9,7 +9,7 @@
       "target": 131.98785714285714,
       "quantity": 0.053147996729354045,
       "entry_candle": "2026-12-04T17:00:00+00:00",
-      "last_processed_candle": "2026-12-06T01:45:00+00:00"
+      "last_processed_candle": "2026-12-06T10:15:00+00:00"
     }
   },
   "closed": [
@@ -1983,6 +1983,6 @@
     }
   ],
   "meta": {
-    "last_crypto_signal": "QNT-SWAP-USDT:1796522400000"
+    "last_crypto_signal": "ZEC-SWAP-USDT:1796553000000"
   }
 }
