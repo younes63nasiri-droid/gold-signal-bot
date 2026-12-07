@@ -1,17 +1,6 @@
 {
-  "balance": 995.0707312516885,
-  "open": {
-    "ANT-SWAP-USDT:2026-12-04T17:00:00+00:00": {
-      "symbol": "ANT-SWAP-USDT",
-      "direction": "LONG",
-      "entry": 122.3,
-      "stop": 117.45607142857143,
-      "target": 131.98785714285714,
-      "quantity": 0.053147996729354045,
-      "entry_candle": "2026-12-04T17:00:00+00:00",
-      "last_processed_candle": "2026-12-07T09:30:00+00:00"
-    }
-  },
+  "balance": 994.8056406188769,
+  "open": {},
   "closed": [
     {
       "symbol": "DODOX-SWAP-USDT",
@@ -1980,9 +1969,25 @@
       "gross_pnl": 0.06520360873907335,
       "fees": 0.002360877834756556,
       "net_pnl": 0.0628427309043168
+    },
+    {
+      "symbol": "ANT-SWAP-USDT",
+      "direction": "LONG",
+      "entry": 122.3,
+      "stop": 117.45607142857143,
+      "target": 131.98785714285714,
+      "quantity": 0.053147996729354045,
+      "entry_candle": "2026-12-04T17:00:00+00:00",
+      "last_processed_candle": "2026-12-07T14:30:00+00:00",
+      "trade_id": "ANT-SWAP-USDT:2026-12-04T17:00:00+00:00",
+      "exit": 117.45607142857143,
+      "exit_reason": "STOP_LOSS",
+      "gross_pnl": -0.2574450998715099,
+      "fees": 0.007645532940077093,
+      "net_pnl": -0.26509063281158696
     }
   ],
   "meta": {
-    "last_crypto_signal": "NVDA-SWAP-USDT:1796636700000"
+    "last_crypto_signal": "BTC-SWAP-USDT:1796686200000"
   }
 }
