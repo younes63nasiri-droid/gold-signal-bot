@@ -1,6 +1,17 @@
 {
   "balance": 994.8056406188769,
-  "open": {},
+  "open": {
+    "SOL-SWAP-USDT:2026-12-09T05:00:00+00:00": {
+      "symbol": "SOL-SWAP-USDT",
+      "direction": "SHORT",
+      "entry": 59.4,
+      "stop": 59.86178571428571,
+      "target": 58.47642857142857,
+      "quantity": 0.0101010101010101,
+      "entry_candle": "2026-12-09T05:00:00+00:00",
+      "last_processed_candle": null
+    }
+  },
   "closed": [
     {
       "symbol": "DODOX-SWAP-USDT",
@@ -1988,6 +1999,6 @@
     }
   ],
   "meta": {
-    "last_crypto_signal": "PLTR-SWAP-USDT:1796763600000"
+    "last_crypto_signal": "SOL-SWAP-USDT:1796793300000"
   }
 }
