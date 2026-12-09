@@ -1,17 +1,6 @@
 {
-  "balance": 994.8056406188769,
-  "open": {
-    "SOL-SWAP-USDT:2026-12-09T05:00:00+00:00": {
-      "symbol": "SOL-SWAP-USDT",
-      "direction": "SHORT",
-      "entry": 59.4,
-      "stop": 59.86178571428571,
-      "target": 58.47642857142857,
-      "quantity": 0.0101010101010101,
-      "entry_candle": "2026-12-09T05:00:00+00:00",
-      "last_processed_candle": null
-    }
-  },
+  "balance": 994.8002533180111,
+  "open": {},
   "closed": [
     {
       "symbol": "DODOX-SWAP-USDT",
@@ -1996,9 +1985,25 @@
       "gross_pnl": -0.2574450998715099,
       "fees": 0.007645532940077093,
       "net_pnl": -0.26509063281158696
+    },
+    {
+      "symbol": "SOL-SWAP-USDT",
+      "direction": "SHORT",
+      "entry": 59.4,
+      "stop": 59.86178571428571,
+      "target": 58.47642857142857,
+      "quantity": 0.0101010101010101,
+      "entry_candle": "2026-12-09T05:00:00+00:00",
+      "last_processed_candle": "2026-12-09T07:00:00+00:00",
+      "trade_id": "SOL-SWAP-USDT:2026-12-09T05:00:00+00:00",
+      "exit": 59.86178571428571,
+      "exit_reason": "STOP_LOSS",
+      "gross_pnl": -0.0046645021645021255,
+      "fees": 0.0007227987012987013,
+      "net_pnl": -0.005387300865800827
     }
   ],
   "meta": {
-    "last_crypto_signal": "SOL-SWAP-USDT:1796793300000"
+    "last_crypto_signal": "XBR-SWAP-USDT:1796843700000"
   }
 }
