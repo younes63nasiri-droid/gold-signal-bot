@@ -533,4 +533,16 @@ if __name__ == "__main__":
         except Exception as telegram_error:
             print(f"ارسال گزارش خطای طلا ناموفق بود: {telegram_error}")
 
-    print("Gold-only mode: crypto scanning is disabled for this bot.")
+    print("شروع اسکن کل بازار ارز دیجیتال...")
+    try:
+        analyze_best_crypto_market()
+    except Exception as error:
+        print(f"خطا در اسکن بازار ارز دیجیتال: {error}")
+        try:
+            send_telegram(
+                f"⚠️ خطا در اسکن بازار ارز دیجیتال\\n"
+                f"{type(error).__name__}: {error}\\n"
+                "در اجرای بعدی دوباره تلاش می‌کنم."
+            )
+        except Exception as telegram_error:
+            print(f"ارسال گزارش خطای اسکن ناموفق بود: {telegram_error}")
