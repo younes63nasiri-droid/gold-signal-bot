@@ -132,10 +132,15 @@ def send_telegram(message):
         raise RuntimeError("Secret اختصاصی GOLD_TELEGRAM_CHAT_ID تنظیم نشده است.")
     url = f"https://api.telegram.org/bot{TOKEN}/sendMessage"
     response = requests.post(url, data={"chat_id": CHAT_ID, "text": message}, timeout=20)
-    response.raise_for_status()
-    result = response.json()
-    if not result.get("ok"):
-        raise RuntimeError(f"Telegram API error: {result}")
+    try:
+        result = response.json()
+    except ValueError:
+        result = {"description": response.text[:500]}
+    if response.status_code >= 400 or not result.get("ok"):
+        # Report Telegram's actual reason (e.g. blocked bot or invalid chat_id),
+        # without ever exposing the bot token or chat identifier.
+        reason = result.get("description") or response.reason
+        raise RuntimeError(f"Telegram sendMessage failed ({response.status_code}): {reason}")
 
 
 def format_price(value):
