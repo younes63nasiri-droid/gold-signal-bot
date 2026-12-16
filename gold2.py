@@ -407,7 +407,7 @@ def analyze():
         f"🎯 حد سود اول: {format_price(target_1)}\n"
         f"🛑 حد ضرر: {format_price(stop_loss)}\n"
         + (f"⚖️ اهرم متغیر: {leverage}x (سقف رسمی قرارداد: {gold_leverage_cap}x)\n" if paper_plan.allowed else "⚖️ ورود انجام نمی‌شود؛ شرایط مارجین/ریسک با مارجین ثابت ۰٫۵۰ USDT سازگار نیست.\n")
-        + (f"🧪 مارجین ثابت آزمایشی: {paper_plan.margin_usdt:.2f} USDT | حجم اسمی: {paper_plan.notional_usdt:.2f} USDT | ریسک: {paper_plan.max_loss_usdt:.4f} USDT\n" if paper_plan.allowed else "🧪 ورود آزمایشی رد شد: " + paper_plan.reason + "\n")
+        + (f"🧪 مارجین آزمایشی: {paper_plan.margin_usdt:.2f} USDT | حجم اسمی: {paper_plan.notional_usdt:.2f} USDT | ریسک: {paper_plan.max_loss_usdt:.4f} USDT\n" if paper_plan.allowed else "🧪 ورود آزمایشی رد شد: " + paper_plan.reason + "\n")
         + "⏳ اعتبار ورود: ۱۵ دقیقه؛ اگر قیمت ورود نرسید، سیگنال لغو می‌شود.\n\n"
         f"⏱ زمان سیگنال: {candle_id}\n"
         + paper_performance_report(ledger) + "\\n"
@@ -468,7 +468,7 @@ def analyze_best_crypto_market():
         margin_usdt=ORDER_MARGIN_USDT, risk_pct=0.5,
         max_leverage=min(int(best["leverage_cap"]), 3), min_notional_usdt=float(best["min_notional_usdt"]),
     )
-    leverage = sizing.leverage if sizing.allowed else 1
+    leverage = sizing.leverage if sizing.allowed else None
     sizing_message = (
         "\n📐 برنامه حجم (محاسبه آزمایشی)\n"
         + f"مارجین ثابت: {sizing.margin_usdt:.2f} USDT | حجم اسمی: {sizing.notional_usdt:.2f} USDT\n"
@@ -502,7 +502,7 @@ def analyze_best_crypto_market():
         + f"💰 ورود: {format_price(entry)} USDT\n"
         + f"🎯 حد سود: {format_price(target)} USDT\n"
         + f"🛑 حد ضرر: {format_price(stop)} USDT\n"
-        + f"⚖️ اهرم پیشنهادی متغیر: {leverage}x (سقف 3x)\n"
+        + (f"⚖️ اهرم محاسبه‌شده: {leverage}x (سقف 3x)\n" if sizing.allowed else "⛔ اهرم/حجم محاسبه نشد؛ ورود آزمایشی مجاز نیست.\n")
         + f"📈 RSI: {best['rsi']} | ATR: {best['atr_pct']}%\n"
         + f"💧 حجم معاملات ۲۴ساعته: {best['quote_volume_24h']:.0f} USDT\n"
         + sizing_message
