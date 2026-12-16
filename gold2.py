@@ -243,10 +243,10 @@ def paper_performance_report(ledger):
                 f"| درصد برد {win_rate:.1f}% | خالص {net:+.3f} USDT | کارمزد {fees:.3f}")
 
     return (
-        "📊 عملکرد دفتر آزمایشی (سود خالص پس از کارمزد)\\n"
-        + line("کل", closed) + "\\n"
-        + line("🥇 طلا", groups["gold"]) + "\\n"
-        + line("🪙 ارزها", groups["crypto"]) + "\\n"
+        "📊 عملکرد دفتر آزمایشی (سود خالص پس از کارمزد)\n"
+        + line("کل", closed) + "\n"
+        + line("🥇 طلا", groups["gold"]) + "\n"
+        + line("🪙 ارزها", groups["crypto"]) + "\n"
         + f"📌 معاملات باز: {len(ledger.state.get('open', {}))} | سود شناور محاسبه نشده است."
     )
 
@@ -376,7 +376,7 @@ def analyze():
             f"📊 ATR: {current_atr:.3f}\n"
             f"⏱ زمان کندل: {candle_id}\n\n"
             "ربات فعال است و در بررسی بعدی دوباره بازار را تحلیل می‌کند.\n"
-            + paper_performance_report(ledger) + "\\n"
+            + paper_performance_report(ledger) + "\n"
             + "⚠️ این گزارش توصیه مالی نیست."
         )
         send_telegram(status_message)
@@ -406,11 +406,11 @@ def analyze():
         f"💰 قیمت ورود: {format_price(price)}\n"
         f"🎯 حد سود اول: {format_price(target_1)}\n"
         f"🛑 حد ضرر: {format_price(stop_loss)}\n"
-        + (f"⚖️ اهرم متغیر: {leverage}x (سقف رسمی قرارداد: {gold_leverage_cap}x)\n" if paper_plan.allowed else "⚖️ ورود انجام نمی‌شود؛ شرایط مارجین/ریسک با مارجین ثابت ۰٫۵۰ USDT سازگار نیست.\n")
-        + (f"🧪 مارجین ثابت آزمایشی: {paper_plan.margin_usdt:.2f} USDT | حجم اسمی: {paper_plan.notional_usdt:.2f} USDT | ریسک: {paper_plan.max_loss_usdt:.4f} USDT\n" if paper_plan.allowed else "🧪 ورود آزمایشی رد شد: " + paper_plan.reason + "\n")
+        + (f"⚖️ اهرم متغیر: {leverage}x (سقف رسمی قرارداد: {gold_leverage_cap}x)\n" if paper_plan.allowed else "⛔ ورود آزمایشی مجاز نیست؛ سفارش باز نمی‌شود. دلیل: " + paper_plan.reason + "\n")
+        + (f"🧪 مارجین آزمایشی: {paper_plan.margin_usdt:.2f} USDT | حجم اسمی: {paper_plan.notional_usdt:.2f} USDT | ریسک: {paper_plan.max_loss_usdt:.4f} USDT\n" if paper_plan.allowed else "🧪 ورود آزمایشی رد شد: " + paper_plan.reason + "\n")
         + "⏳ اعتبار ورود: ۱۵ دقیقه؛ اگر قیمت ورود نرسید، سیگنال لغو می‌شود.\n\n"
         f"⏱ زمان سیگنال: {candle_id}\n"
-        + paper_performance_report(ledger) + "\\n"
+        + paper_performance_report(ledger) + "\n"
         + "⚠️ سیگنال آزمایشی است؛ قبل از معامله بررسی شود."
     )
     send_telegram(message)
@@ -447,7 +447,7 @@ def analyze_best_crypto_market():
             + "\n🟡 فعلاً هیچ موقعیت قدرتمندی پیدا نشد.\n"
             + "برای جلوگیری از سیگنال ضعیف، ورود پیشنهاد نمی‌شود.\n"
             + "ربات در نوبت بعدی دوباره بازار را اسکن می‌کند.\n"
-            + "\\n" + paper_performance_report(ledger)
+            + "\n" + paper_performance_report(ledger)
         )
         print("No qualifying crypto opportunity.")
         return
@@ -468,7 +468,7 @@ def analyze_best_crypto_market():
         margin_usdt=ORDER_MARGIN_USDT, risk_pct=0.5,
         max_leverage=min(int(best["leverage_cap"]), 3), min_notional_usdt=float(best["min_notional_usdt"]),
     )
-    leverage = sizing.leverage if sizing.allowed else 1
+    leverage = sizing.leverage if sizing.allowed else None
     sizing_message = (
         "\n📐 برنامه حجم (محاسبه آزمایشی)\n"
         + f"مارجین ثابت: {sizing.margin_usdt:.2f} USDT | حجم اسمی: {sizing.notional_usdt:.2f} USDT\n"
@@ -477,12 +477,20 @@ def analyze_best_crypto_market():
         if sizing.allowed
         else "\n⛔ معامله از نظر مدیریت ریسک مجاز نیست: " + sizing.reason
     )
-    # Open only one simulated position per unique closed candle.
+    # Keep at most one open crypto paper position portfolio-wide.
+    # This prevents repeated scans from silently accumulating exposure across symbols.
+    open_crypto = [
+        t for t in ledger.state["open"].values()
+        if str(t.get("symbol", "")).endswith("-SWAP-USDT")
+    ]
+    portfolio_slot_available = len(open_crypto) == 0
+    if sizing.allowed and not portfolio_slot_available:
+        sizing_message += "\\n⛔ ورود آزمایشی جدید انجام نشد: یک موقعیت رمزارزی دیگر هنوز باز است."
     try:
         crypto_bars = get_crypto_candles(symbol, "15m")
         latest_bar = crypto_bars[-1]
         trade_id = f"{symbol}:{latest_bar['openTime']}"
-        if sizing.allowed and not any(t.get("symbol") == symbol for t in ledger.state["open"].values()):
+        if sizing.allowed and portfolio_slot_available and not any(t.get("symbol") == symbol for t in ledger.state["open"].values()):
             if ledger.open_trade(trade_id, symbol, direction, entry, stop, target, sizing.quantity):
                 ledger.state["open"][trade_id]["entry_candle"] = str(latest_bar["openTime"])
         for bar in crypto_bars:
@@ -502,11 +510,11 @@ def analyze_best_crypto_market():
         + f"💰 ورود: {format_price(entry)} USDT\n"
         + f"🎯 حد سود: {format_price(target)} USDT\n"
         + f"🛑 حد ضرر: {format_price(stop)} USDT\n"
-        + f"⚖️ اهرم پیشنهادی متغیر: {leverage}x (سقف 3x)\n"
+        + (f"⚖️ اهرم محاسبه‌شده: {leverage}x (سقف 3x)\n" if sizing.allowed else "⛔ اهرم/حجم محاسبه نشد؛ ورود آزمایشی مجاز نیست.\n")
         + f"📈 RSI: {best['rsi']} | ATR: {best['atr_pct']}%\n"
         + f"💧 حجم معاملات ۲۴ساعته: {best['quote_volume_24h']:.0f} USDT\n"
         + sizing_message
-        + "\\n" + paper_performance_report(ledger)
+        + "\n" + paper_performance_report(ledger)
         + "\n⚠️ فقط شبیه‌سازی است؛ هیچ سفارش واقعی ثبت نمی‌شود."
     )
     send_telegram(message)
@@ -526,8 +534,8 @@ if __name__ == "__main__":
         print(f"خطا در بررسی طلا: {error}")
         try:
             send_telegram(
-                f"⚠️ خطا در بررسی طلا | XAU/USD\\n"
-                f"{type(error).__name__}: {error}\\n"
+                f"⚠️ خطا در بررسی طلا | XAU/USD\n"
+                f"{type(error).__name__}: {error}\n"
                 "بررسی ارزهای دیجیتال بدون توقف ادامه پیدا می‌کند."
             )
         except Exception as telegram_error:
@@ -540,8 +548,8 @@ if __name__ == "__main__":
         print(f"خطا در اسکن بازار ارز دیجیتال: {error}")
         try:
             send_telegram(
-                f"⚠️ خطا در اسکن بازار ارز دیجیتال\\n"
-                f"{type(error).__name__}: {error}\\n"
+                f"⚠️ خطا در اسکن بازار ارز دیجیتال\n"
+                f"{type(error).__name__}: {error}\n"
                 "در اجرای بعدی دوباره تلاش می‌کنم."
             )
         except Exception as telegram_error:
