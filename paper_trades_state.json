@@ -1,17 +1,6 @@
 {
-  "balance": 994.8002533180111,
-  "open": {
-    "ENA-SWAP-USDT:2026-12-15T21:45:00+00:00": {
-      "symbol": "ENA-SWAP-USDT",
-      "direction": "SHORT",
-      "entry": 0.09801,
-      "stop": 0.09938357142857143,
-      "target": 0.09526285714285714,
-      "quantity": 6.1218243036424855,
-      "entry_candle": "2026-12-15T21:45:00+00:00",
-      "last_processed_candle": null
-    }
-  },
+  "balance": 994.816360934435,
+  "open": {},
   "closed": [
     {
       "symbol": "DODOX-SWAP-USDT",
@@ -2012,9 +2001,25 @@
       "gross_pnl": -0.0046645021645021255,
       "fees": 0.0007227987012987013,
       "net_pnl": -0.005387300865800827
+    },
+    {
+      "symbol": "ENA-SWAP-USDT",
+      "direction": "SHORT",
+      "entry": 0.09801,
+      "stop": 0.09938357142857143,
+      "target": 0.09526285714285714,
+      "quantity": 6.1218243036424855,
+      "entry_candle": "2026-12-15T21:45:00+00:00",
+      "last_processed_candle": "2026-12-16T00:00:00+00:00",
+      "trade_id": "ENA-SWAP-USDT:2026-12-15T21:45:00+00:00",
+      "exit": 0.09526285714285714,
+      "exit_reason": "TAKE_PROFIT",
+      "gross_pnl": 0.016817525908435046,
+      "fees": 0.0007099094844549389,
+      "net_pnl": 0.016107616423980106
     }
   ],
   "meta": {
-    "last_crypto_signal": "ENA-SWAP-USDT:1797372000000"
+    "last_crypto_signal": "XRP-SWAP-USDT:1797414300000"
   }
 }
