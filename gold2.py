@@ -406,7 +406,7 @@ def analyze():
         f"💰 قیمت ورود: {format_price(price)}\n"
         f"🎯 حد سود اول: {format_price(target_1)}\n"
         f"🛑 حد ضرر: {format_price(stop_loss)}\n"
-        + (f"⚖️ اهرم متغیر: {leverage}x (سقف رسمی قرارداد: {gold_leverage_cap}x)\n" if paper_plan.allowed else "⚖️ ورود انجام نمی‌شود؛ شرایط مارجین/ریسک با مارجین ثابت ۰٫۵۰ USDT سازگار نیست.\n")
+        + (f"⚖️ اهرم متغیر: {leverage}x (سقف رسمی قرارداد: {gold_leverage_cap}x)\n" if paper_plan.allowed else "⛔ ورود آزمایشی مجاز نیست؛ سفارش باز نمی‌شود. دلیل: " + paper_plan.reason + "\n")
         + (f"🧪 مارجین آزمایشی: {paper_plan.margin_usdt:.2f} USDT | حجم اسمی: {paper_plan.notional_usdt:.2f} USDT | ریسک: {paper_plan.max_loss_usdt:.4f} USDT\n" if paper_plan.allowed else "🧪 ورود آزمایشی رد شد: " + paper_plan.reason + "\n")
         + "⏳ اعتبار ورود: ۱۵ دقیقه؛ اگر قیمت ورود نرسید، سیگنال لغو می‌شود.\n\n"
         f"⏱ زمان سیگنال: {candle_id}\n"
@@ -477,12 +477,20 @@ def analyze_best_crypto_market():
         if sizing.allowed
         else "\n⛔ معامله از نظر مدیریت ریسک مجاز نیست: " + sizing.reason
     )
-    # Open only one simulated position per unique closed candle.
+    # Keep at most one open crypto paper position portfolio-wide.
+    # This prevents repeated scans from silently accumulating exposure across symbols.
+    open_crypto = [
+        t for t in ledger.state["open"].values()
+        if str(t.get("symbol", "")).endswith("-SWAP-USDT")
+    ]
+    portfolio_slot_available = len(open_crypto) == 0
+    if sizing.allowed and not portfolio_slot_available:
+        sizing_message += "\\n⛔ ورود آزمایشی جدید انجام نشد: یک موقعیت رمزارزی دیگر هنوز باز است."
     try:
         crypto_bars = get_crypto_candles(symbol, "15m")
         latest_bar = crypto_bars[-1]
         trade_id = f"{symbol}:{latest_bar['openTime']}"
-        if sizing.allowed and not any(t.get("symbol") == symbol for t in ledger.state["open"].values()):
+        if sizing.allowed and portfolio_slot_available and not any(t.get("symbol") == symbol for t in ledger.state["open"].values()):
             if ledger.open_trade(trade_id, symbol, direction, entry, stop, target, sizing.quantity):
                 ledger.state["open"][trade_id]["entry_candle"] = str(latest_bar["openTime"])
         for bar in crypto_bars:
