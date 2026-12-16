@@ -243,10 +243,10 @@ def paper_performance_report(ledger):
                 f"| درصد برد {win_rate:.1f}% | خالص {net:+.3f} USDT | کارمزد {fees:.3f}")
 
     return (
-        "📊 عملکرد دفتر آزمایشی (سود خالص پس از کارمزد)\\n"
-        + line("کل", closed) + "\\n"
-        + line("🥇 طلا", groups["gold"]) + "\\n"
-        + line("🪙 ارزها", groups["crypto"]) + "\\n"
+        "📊 عملکرد دفتر آزمایشی (سود خالص پس از کارمزد)\n"
+        + line("کل", closed) + "\n"
+        + line("🥇 طلا", groups["gold"]) + "\n"
+        + line("🪙 ارزها", groups["crypto"]) + "\n"
         + f"📌 معاملات باز: {len(ledger.state.get('open', {}))} | سود شناور محاسبه نشده است."
     )
 
@@ -376,7 +376,7 @@ def analyze():
             f"📊 ATR: {current_atr:.3f}\n"
             f"⏱ زمان کندل: {candle_id}\n\n"
             "ربات فعال است و در بررسی بعدی دوباره بازار را تحلیل می‌کند.\n"
-            + paper_performance_report(ledger) + "\\n"
+            + paper_performance_report(ledger) + "\n"
             + "⚠️ این گزارش توصیه مالی نیست."
         )
         send_telegram(status_message)
@@ -410,7 +410,7 @@ def analyze():
         + (f"🧪 مارجین آزمایشی: {paper_plan.margin_usdt:.2f} USDT | حجم اسمی: {paper_plan.notional_usdt:.2f} USDT | ریسک: {paper_plan.max_loss_usdt:.4f} USDT\n" if paper_plan.allowed else "🧪 ورود آزمایشی رد شد: " + paper_plan.reason + "\n")
         + "⏳ اعتبار ورود: ۱۵ دقیقه؛ اگر قیمت ورود نرسید، سیگنال لغو می‌شود.\n\n"
         f"⏱ زمان سیگنال: {candle_id}\n"
-        + paper_performance_report(ledger) + "\\n"
+        + paper_performance_report(ledger) + "\n"
         + "⚠️ سیگنال آزمایشی است؛ قبل از معامله بررسی شود."
     )
     send_telegram(message)
@@ -447,7 +447,7 @@ def analyze_best_crypto_market():
             + "\n🟡 فعلاً هیچ موقعیت قدرتمندی پیدا نشد.\n"
             + "برای جلوگیری از سیگنال ضعیف، ورود پیشنهاد نمی‌شود.\n"
             + "ربات در نوبت بعدی دوباره بازار را اسکن می‌کند.\n"
-            + "\\n" + paper_performance_report(ledger)
+            + "\n" + paper_performance_report(ledger)
         )
         print("No qualifying crypto opportunity.")
         return
@@ -506,7 +506,7 @@ def analyze_best_crypto_market():
         + f"📈 RSI: {best['rsi']} | ATR: {best['atr_pct']}%\n"
         + f"💧 حجم معاملات ۲۴ساعته: {best['quote_volume_24h']:.0f} USDT\n"
         + sizing_message
-        + "\\n" + paper_performance_report(ledger)
+        + "\n" + paper_performance_report(ledger)
         + "\n⚠️ فقط شبیه‌سازی است؛ هیچ سفارش واقعی ثبت نمی‌شود."
     )
     send_telegram(message)
@@ -526,8 +526,8 @@ if __name__ == "__main__":
         print(f"خطا در بررسی طلا: {error}")
         try:
             send_telegram(
-                f"⚠️ خطا در بررسی طلا | XAU/USD\\n"
-                f"{type(error).__name__}: {error}\\n"
+                f"⚠️ خطا در بررسی طلا | XAU/USD\n"
+                f"{type(error).__name__}: {error}\n"
                 "بررسی ارزهای دیجیتال بدون توقف ادامه پیدا می‌کند."
             )
         except Exception as telegram_error:
@@ -540,8 +540,8 @@ if __name__ == "__main__":
         print(f"خطا در اسکن بازار ارز دیجیتال: {error}")
         try:
             send_telegram(
-                f"⚠️ خطا در اسکن بازار ارز دیجیتال\\n"
-                f"{type(error).__name__}: {error}\\n"
+                f"⚠️ خطا در اسکن بازار ارز دیجیتال\n"
+                f"{type(error).__name__}: {error}\n"
                 "در اجرای بعدی دوباره تلاش می‌کنم."
             )
         except Exception as telegram_error:
