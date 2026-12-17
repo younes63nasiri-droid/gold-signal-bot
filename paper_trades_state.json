@@ -1,6 +1,17 @@
 {
   "balance": 994.816360934435,
-  "open": {},
+  "open": {
+    "EDEN-SWAP-USDT:2026-12-17T01:00:00+00:00": {
+      "symbol": "EDEN-SWAP-USDT",
+      "direction": "SHORT",
+      "entry": 0.05783,
+      "stop": 0.0592925,
+      "target": 0.054905,
+      "quantity": 10.375237765865467,
+      "entry_candle": "2026-12-17T01:00:00+00:00",
+      "last_processed_candle": null
+    }
+  },
   "closed": [
     {
       "symbol": "DODOX-SWAP-USDT",
@@ -2020,6 +2031,6 @@
     }
   ],
   "meta": {
-    "last_crypto_signal": "1000PEPE-SWAP-USDT:1797450300000"
+    "last_crypto_signal": "EDEN-SWAP-USDT:1797470100000"
   }
 }
