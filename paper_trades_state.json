@@ -1,17 +1,6 @@
 {
-  "balance": 994.816360934435,
-  "open": {
-    "EDEN-SWAP-USDT:2026-12-17T01:00:00+00:00": {
-      "symbol": "EDEN-SWAP-USDT",
-      "direction": "SHORT",
-      "entry": 0.05783,
-      "stop": 0.0592925,
-      "target": 0.054905,
-      "quantity": 10.375237765865467,
-      "entry_candle": "2026-12-17T01:00:00+00:00",
-      "last_processed_candle": null
-    }
-  },
+  "balance": 994.8004580449312,
+  "open": {},
   "closed": [
     {
       "symbol": "DODOX-SWAP-USDT",
@@ -2028,9 +2017,25 @@
       "gross_pnl": 0.016817525908435046,
       "fees": 0.0007099094844549389,
       "net_pnl": 0.016107616423980106
+    },
+    {
+      "symbol": "EDEN-SWAP-USDT",
+      "direction": "SHORT",
+      "entry": 0.05783,
+      "stop": 0.0592925,
+      "target": 0.054905,
+      "quantity": 10.375237765865467,
+      "entry_candle": "2026-12-17T01:00:00+00:00",
+      "last_processed_candle": "2026-12-17T01:30:00+00:00",
+      "trade_id": "EDEN-SWAP-USDT:2026-12-17T01:00:00+00:00",
+      "exit": 0.0592925,
+      "exit_reason": "STOP_LOSS",
+      "gross_pnl": -0.015173785232578231,
+      "fees": 0.0007291042711395469,
+      "net_pnl": -0.01590288950371778
     }
   ],
   "meta": {
-    "last_crypto_signal": "EDEN-SWAP-USDT:1797470100000"
+    "last_crypto_signal": "MU-SWAP-USDT:1797492600000"
   }
 }
