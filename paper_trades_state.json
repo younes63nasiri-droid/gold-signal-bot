@@ -1,6 +1,17 @@
 {
   "balance": 994.8004580449312,
-  "open": {},
+  "open": {
+    "ENA-SWAP-USDT:2026-12-17T22:30:00+00:00": {
+      "symbol": "ENA-SWAP-USDT",
+      "direction": "LONG",
+      "entry": 0.1188,
+      "stop": 0.11738142857142858,
+      "target": 0.12163714285714286,
+      "quantity": 5.05050505050505,
+      "entry_candle": "2026-12-17T22:30:00+00:00",
+      "last_processed_candle": null
+    }
+  },
   "closed": [
     {
       "symbol": "DODOX-SWAP-USDT",
@@ -2036,6 +2047,6 @@
     }
   ],
   "meta": {
-    "last_crypto_signal": "FRAX-SWAP-USDT:1797534900000"
+    "last_crypto_signal": "ENA-SWAP-USDT:1797547500000"
   }
 }
