@@ -1,14 +1,14 @@
 {
-  "balance": 994.8004580449312,
+  "balance": 994.7925778414681,
   "open": {
-    "ENA-SWAP-USDT:2026-12-17T22:30:00+00:00": {
+    "ENA-SWAP-USDT:2026-12-18T01:45:00+00:00": {
       "symbol": "ENA-SWAP-USDT",
       "direction": "LONG",
-      "entry": 0.1188,
-      "stop": 0.11738142857142858,
-      "target": 0.12163714285714286,
-      "quantity": 5.05050505050505,
-      "entry_candle": "2026-12-17T22:30:00+00:00",
+      "entry": 0.11901,
+      "stop": 0.11720464285714287,
+      "target": 0.12262071428571429,
+      "quantity": 5.0415931434333245,
+      "entry_candle": "2026-12-18T01:45:00+00:00",
       "last_processed_candle": null
     }
   },
@@ -2044,9 +2044,25 @@
       "gross_pnl": -0.015173785232578231,
       "fees": 0.0007291042711395469,
       "net_pnl": -0.01590288950371778
+    },
+    {
+      "symbol": "ENA-SWAP-USDT",
+      "direction": "LONG",
+      "entry": 0.1188,
+      "stop": 0.11738142857142858,
+      "target": 0.12163714285714286,
+      "quantity": 5.05050505050505,
+      "entry_candle": "2026-12-17T22:30:00+00:00",
+      "last_processed_candle": "2026-12-17T23:15:00+00:00",
+      "trade_id": "ENA-SWAP-USDT:2026-12-17T22:30:00+00:00",
+      "exit": 0.11738142857142858,
+      "exit_reason": "STOP_LOSS",
+      "gross_pnl": -0.00716450216450213,
+      "fees": 0.0007157012987012986,
+      "net_pnl": -0.00788020346320343
     }
   ],
   "meta": {
-    "last_crypto_signal": "ENA-SWAP-USDT:1797547500000"
+    "last_crypto_signal": "ENA-SWAP-USDT:1797559200000"
   }
 }
