@@ -1,17 +1,6 @@
 {
-  "balance": 994.782761426401,
-  "open": {
-    "ENA-SWAP-USDT:2026-12-19T18:30:00+00:00": {
-      "symbol": "ENA-SWAP-USDT",
-      "direction": "LONG",
-      "entry": 0.12647,
-      "stop": 0.12410535714285714,
-      "target": 0.1311992857142857,
-      "quantity": 4.744208112595873,
-      "entry_candle": "2026-12-19T18:30:00+00:00",
-      "last_processed_candle": null
-    }
-  },
+  "balance": 994.804464680024,
+  "open": {},
   "closed": [
     {
       "symbol": "DODOX-SWAP-USDT",
@@ -2076,9 +2065,25 @@
       "gross_pnl": -0.009101876192876916,
       "fees": 0.0007145388742842738,
       "net_pnl": -0.00981641506716119
+    },
+    {
+      "symbol": "ENA-SWAP-USDT",
+      "direction": "LONG",
+      "entry": 0.12647,
+      "stop": 0.12410535714285714,
+      "target": 0.1311992857142857,
+      "quantity": 4.744208112595873,
+      "entry_candle": "2026-12-19T18:30:00+00:00",
+      "last_processed_candle": "2026-12-19T21:00:00+00:00",
+      "trade_id": "ENA-SWAP-USDT:2026-12-19T18:30:00+00:00",
+      "exit": 0.1311992857142857,
+      "exit_reason": "TAKE_PROFIT",
+      "gross_pnl": 0.022436715652498048,
+      "fees": 0.0007334620293914987,
+      "net_pnl": 0.021703253623106548
     }
   ],
   "meta": {
-    "last_crypto_signal": "ENA-SWAP-USDT:1797705900000"
+    "last_crypto_signal": "PIEVERSE-SWAP-USDT:1797716700000"
   }
 }
