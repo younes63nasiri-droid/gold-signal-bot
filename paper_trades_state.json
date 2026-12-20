@@ -9,7 +9,7 @@
       "target": 2.9005714285714284,
       "quantity": 0.21668472372697722,
       "entry_candle": "2026-12-20T17:00:00+00:00",
-      "last_processed_candle": null
+      "last_processed_candle": "2026-12-20T20:15:00+00:00"
     }
   },
   "closed": [
@@ -2095,6 +2095,6 @@
     }
   ],
   "meta": {
-    "last_crypto_signal": "EGLD-SWAP-USDT:1797786900000"
+    "last_crypto_signal": "HYPE-SWAP-USDT:1797798600000"
   }
 }
