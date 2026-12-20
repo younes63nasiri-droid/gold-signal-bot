@@ -1,17 +1,6 @@
 {
-  "balance": 994.804464680024,
-  "open": {
-    "EGLD-SWAP-USDT:2026-12-20T17:00:00+00:00": {
-      "symbol": "EGLD-SWAP-USDT",
-      "direction": "LONG",
-      "entry": 2.769,
-      "stop": 2.703214285714286,
-      "target": 2.9005714285714284,
-      "quantity": 0.21668472372697722,
-      "entry_candle": "2026-12-20T17:00:00+00:00",
-      "last_processed_candle": "2026-12-20T20:15:00+00:00"
-    }
-  },
+  "balance": 994.7894984735544,
+  "open": {},
   "closed": [
     {
       "symbol": "DODOX-SWAP-USDT",
@@ -2092,9 +2081,25 @@
       "gross_pnl": 0.022436715652498048,
       "fees": 0.0007334620293914987,
       "net_pnl": 0.021703253623106548
+    },
+    {
+      "symbol": "EGLD-SWAP-USDT",
+      "direction": "LONG",
+      "entry": 2.769,
+      "stop": 2.703214285714286,
+      "target": 2.9005714285714284,
+      "quantity": 0.21668472372697722,
+      "entry_candle": "2026-12-20T17:00:00+00:00",
+      "last_processed_candle": "2026-12-20T21:00:00+00:00",
+      "trade_id": "EGLD-SWAP-USDT:2026-12-20T17:00:00+00:00",
+      "exit": 2.703214285714286,
+      "exit_reason": "STOP_LOSS",
+      "gross_pnl": -0.014254759325181821,
+      "fees": 0.0007114471444048909,
+      "net_pnl": -0.014966206469586713
     }
   ],
   "meta": {
-    "last_crypto_signal": "HYPE-SWAP-USDT:1797798600000"
+    "last_crypto_signal": "SKYAI-SWAP-USDT:1797810300000"
   }
 }
