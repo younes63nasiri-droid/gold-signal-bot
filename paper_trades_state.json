@@ -1,17 +1,6 @@
 {
-  "balance": 994.7862862041817,
-  "open": {
-    "BANANA-SWAP-USDT:2027-01-01T09:30:00+00:00": {
-      "symbol": "BANANA-SWAP-USDT",
-      "direction": "LONG",
-      "entry": 5.231,
-      "stop": 4.945892857142857,
-      "target": 5.801214285714286,
-      "quantity": 0.11470082202255782,
-      "entry_candle": "2027-01-01T09:30:00+00:00",
-      "last_processed_candle": null
-    }
-  },
+  "balance": 994.7528838017456,
+  "open": {},
   "closed": [
     {
       "symbol": "DODOX-SWAP-USDT",
@@ -2124,9 +2113,25 @@
       "gross_pnl": -0.0024907749077491,
       "fees": 0.0007214944649446494,
       "net_pnl": -0.0032122693726937494
+    },
+    {
+      "symbol": "BANANA-SWAP-USDT",
+      "direction": "LONG",
+      "entry": 5.231,
+      "stop": 4.945892857142857,
+      "target": 5.801214285714286,
+      "quantity": 0.11470082202255782,
+      "entry_candle": "2027-01-01T09:30:00+00:00",
+      "last_processed_candle": "2027-01-01T10:45:00+00:00",
+      "trade_id": "BANANA-SWAP-USDT:2027-01-01T09:30:00+00:00",
+      "exit": 4.945892857142857,
+      "exit_reason": "STOP_LOSS",
+      "gross_pnl": -0.03270202365021713,
+      "fees": 0.0007003787858098696,
+      "net_pnl": -0.033402402436027
     }
   ],
   "meta": {
-    "last_crypto_signal": "BANANA-SWAP-USDT:1798796700000"
+    "last_crypto_signal": "ETH-SWAP-USDT:1798826400000"
   }
 }
