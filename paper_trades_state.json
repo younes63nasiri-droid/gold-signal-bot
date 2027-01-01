@@ -1,6 +1,17 @@
 {
   "balance": 994.7862862041817,
-  "open": {},
+  "open": {
+    "BANANA-SWAP-USDT:2027-01-01T09:30:00+00:00": {
+      "symbol": "BANANA-SWAP-USDT",
+      "direction": "LONG",
+      "entry": 5.231,
+      "stop": 4.945892857142857,
+      "target": 5.801214285714286,
+      "quantity": 0.11470082202255782,
+      "entry_candle": "2027-01-01T09:30:00+00:00",
+      "last_processed_candle": null
+    }
+  },
   "closed": [
     {
       "symbol": "DODOX-SWAP-USDT",
@@ -2116,6 +2127,6 @@
     }
   ],
   "meta": {
-    "last_crypto_signal": "XBR-SWAP-USDT:1798768800000"
+    "last_crypto_signal": "BANANA-SWAP-USDT:1798796700000"
   }
 }
